@@ -30,7 +30,9 @@ Fusion zeigt zwei Arten von Sensoren an: den **internen Umweltsensor** im Gehäu
 
 1. **Verbinden:** Trage die IP-Adresse ein (z. B. `192.168.178.20`) und drücke „Verbinden“. Die IP-Adresse findest du im Router unter „Heimnetz“ oder in Home Assistant unter Einstellungen → System → Netzwerk. Ein Zahlenwert klappt zuverlässiger als ein Name. Nur wenn die Zentrale ein Passwort verlangt, klappe „Ist die Zentrale mit Benutzername und Passwort geschützt?“ auf. Die Statuszeile sagt dir in einfachen Worten, ob es geklappt hat: **Verbunden**, **Anmeldung abgelehnt** (Benutzername/Passwort prüfen) oder **Nicht erreichbar** (Adresse und WLAN prüfen).
 2. **Sensoren auswählen:** Sobald die Verbindung steht, erscheinen alle Sensoren, die sich im Netz melden (das kann nach dem Verbinden bis zu einer Minute dauern). Haken setzen und „Ausgewählte hinzufügen“ drücken. WLAN-Signal und Laufzeit sind ausgeblendet; „auch technische Werte zeigen“ blendet sie ein.
-3. **Das zeigt der WetterCube an:** Hier siehst du die Auswahl mit Namen, Raum und aktuellem Wert. Name und Raum lassen sich ändern, mit dem Haken wird ein Sensor ausgeblendet, mit × entfernt. Danach „Speichern“. Die Werte erscheinen auf der Sensor-Seite des Displays.
+3. **Das zeigt der WetterCube an:** Hier siehst du die Auswahl mit Namen, Raum und aktuellem Wert. Name und Raum lassen sich ändern, mit dem Haken wird ein Sensor ausgeblendet, mit × entfernt. Mit **Kachel** legst du fest, welche Werte zusammen in einer Kachel erscheinen (siehe unten). Danach „Speichern“. Die Werte erscheinen auf der Sensor-Seite des Displays.
+
+**Werte in einer Kachel zusammenfassen:** Trage bei mehreren Sensoren im Feld **Kachel** denselben Namen ein (z. B. „Wohnzimmer“ für Temperatur, Luftfeuchte und Luftdruck eines Raums), dann zeigt das Display sie zusammen in einer Kachel, jeder Wert mit eigenem Icon und Namen. Bleibt das Feld leer, bekommt der Sensor wie bisher eine eigene Kachel. Zwei Knöpfe sparen Tipparbeit: **Pro Raum zusammenfassen** setzt als Kachel-Namen den Raum (nur wenn der Raum mehrere Sensoren hat), **Alle einzeln anzeigen** leert alle Kachel-Felder. Beim Hinzufügen aus der Suche fasst ein Haken die Werte **desselben Geräts** automatisch zusammen (voreingestellt an, jederzeit änderbar). Die Reihenfolge der Kacheln und der Werte darin richtet sich nach der Reihenfolge der Sensoren (erweiterte Einstellungen).
 
 Icon, Korrektur, Reihenfolge, Abgleich, Höhe und das Hinzufügen von Hand (MQTT-Thema) stehen unter „Erweiterte Einstellungen zeigen“, damit die Seite für Einsteiger übersichtlich bleibt.
 
@@ -54,7 +56,7 @@ topic read +/status
 
 ### Sensor-Seite
 
-Die Seite „Sensoren“ (nach der Luftqualität) zeigt je sichtbarem Sensor eine Kachel mit **Icon, Name, Raum, Wert und Statuspunkt** (grün online, rot offline oder veraltet, grau noch kein Wert). Bis zu 16 Sensoren passen; ab neun werden die Kacheln kompakt. In der WebUI lässt sich pro Sensor das **Icon** wählen (Thermometer, Luftfeuchte, Luftdruck, Wind, Pollen, UV, Regentropfen, …), sonst wählt die Firmware es nach der Einheit.
+Die Seite „Sensoren“ (nach der Luftqualität) zeigt je Kachel entweder einen einzelnen Sensor mit **Icon, Name, Raum, Wert und Statuspunkt** oder, wenn du Sensoren in der WebUI zusammengefasst hast, einen **Kachel-Namen mit einer Zeile je Wert** (Icon, Name, Wert). Der Statuspunkt ist grün, wenn alle Werte der Kachel aktuell sind, rot, wenn mindestens einer offline oder veraltet ist, grau, solange noch nichts empfangen wurde. Bis zu 16 Sensoren passen; ab neun Kacheln werden sie kompakt, Kacheln mit mehreren Werten dürfen höher sein. In der WebUI lässt sich pro Sensor das **Icon** wählen (Thermometer, Luftfeuchte, Luftdruck, Wind, Pollen, UV, Regentropfen, …), sonst wählt die Firmware es nach der Einheit.
 
 Der Wind (Open-Meteo) steht nicht auf dieser Seite, sondern im **Wind-Container des Hauptscreens**: Ein **Pfeil dreht sich weich zur Windrichtung** (er zeigt, wohin der Wind weht), daneben stehen Richtung und Geschwindigkeit.
 
@@ -90,7 +92,9 @@ Open `http://wettercube-fusion.local/sensoren`. The page guides you in three ste
 
 1. **Connect:** enter the IP address (e.g. `192.168.178.20`) and press "Verbinden". Find the IP address in your router under "Heimnetz" (home network) or in Home Assistant under Settings → System → Network. A number is more reliable than a name. Only if the hub asks for a password, open "Ist die Zentrale mit Benutzername und Passwort geschützt?". The status line tells you in plain words whether it worked: **Verbunden** (connected), **Anmeldung abgelehnt** (check user name/password) or **Nicht erreichbar** (check address and WiFi).
 2. **Choose sensors:** once connected, all sensors announcing themselves on the network appear (this can take up to a minute). Tick them and press "Ausgewählte hinzufügen". WiFi signal and uptime are hidden; "auch technische Werte zeigen" shows them.
-3. **What the WetterCube shows:** the selection with name, room and current value. Name and room can be edited, the tick hides a sensor, × removes it. Then "Speichern". The values appear on the sensor page of the display.
+3. **What the WetterCube shows:** the selection with name, room and current value. Name and room can be edited, the tick hides a sensor, × removes it. **Kachel** (tile) decides which values appear together in one tile (see below). Then "Speichern". The values appear on the sensor page of the display.
+
+**Combining values in one tile:** enter the same name in the **Kachel** field of several sensors (e.g. "Wohnzimmer" for the temperature, humidity and pressure of a room) and the display shows them together in one tile, each value with its own icon and name. If the field stays empty, the sensor gets its own tile as before. Two buttons save typing: **Pro Raum zusammenfassen** (combine per room) uses the room as the tile name (only if the room has several sensors), **Alle einzeln anzeigen** (show all separately) clears all tile fields. When adding from the search, a tick combines the values of the **same device** automatically (on by default, can be changed any time). The order of the tiles and of the values inside follows the sensors' order (advanced settings).
 
 Icon, correction, order, calibration, altitude and adding by hand (MQTT topic) are under "Erweiterte Einstellungen zeigen" so the page stays simple for beginners.
 
@@ -106,7 +110,7 @@ The topic of an ESPHome sensor is normally `<node name>/sensor/<name>/state` (pa
 
 ### Sensor page
 
-The "Sensoren" page (after air quality) shows one tile per visible sensor with **icon, name, room, value and status dot** (green online, red offline or stale, gray no value yet). Up to 16 sensors fit; from nine the tiles become compact. The web UI lets you pick the **icon** per sensor (thermometer, humidity, pressure, wind, pollen, UV, raindrop, …), otherwise the firmware picks it by unit.
+The "Sensoren" page (after air quality) shows per tile either a single sensor with **icon, name, room, value and status dot** or, if you combined sensors in the web UI, a **tile name with one row per value** (icon, name, value). The status dot is green when all values of the tile are current, red when at least one is offline or stale, gray while nothing has been received yet. Up to 16 sensors fit; from nine tiles they become compact, tiles with several values may be taller. The web UI lets you pick the **icon** per sensor (thermometer, humidity, pressure, wind, pollen, UV, raindrop, …), otherwise the firmware picks it by unit.
 
 The wind (Open-Meteo) is not on this page but in the **wind container of the main screen**: an **arrow turns smoothly to the wind direction** (it points where the wind blows), with direction and speed next to it.
 
