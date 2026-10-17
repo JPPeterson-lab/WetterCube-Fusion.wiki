@@ -38,10 +38,12 @@ Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mi
 | 4 | **Allergene** | Pollenbelastung der 8 Allergene (Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia) mit Typ-Icon (Baum, Gras, Kraut) für die nächsten 3 Stunden und für 3 Tage; Werte als Chips: keine grau, gering grün, mittel gelb, hoch orange, stark rot |
 | 5 | **Warnkarte 1** | DWD-Warnkarte des Bundeslandes mit Standort-Marker |
 | 6 | **Warnkarte 2** | Liste der aktiven DWD-Warnungen als farbige Karten |
-| 7 | **Luftqualität** | PM2.5, PM10, NO₂, Ozon, farbkodiert nach EU-Grenzwerten |
+| 7 | **Luftqualität** | AQI-Bogen, PM2.5, PM10, NO₂, Ozon (farbkodiert nach EU-Grenzwerten), dazu **Verlauf der nächsten 24 Stunden** als Balken mit der besten Zeit zum Lüften, **Weitere Werte** (Schwefeldioxid, Kohlenmonoxid, Staub) und ein **Tipp** (welcher Stoff die Luftqualität bestimmt, beste Zeit für Lüften und Sport) |
 | 8 | **Sensoren** | Kachel je Sensor (interner Sensor, ESPHome/MQTT) mit Icon, Wert und Statuspunkt |
 | 9 | **Menü** | Helligkeit, Pollen-/DWD-Warnung, Hell/Dunkel, Version |
 | – | **Pollenwarnung** | Warnscreen bei hoher Belastung der gewählten Allergene |
+
+**Luftqualität im Detail:** Der **Verlauf** zeigt den europäischen AQI für die nächsten 24 Stunden als farbige Balken (grün gut bis violett extrem) mit Wert und Uhrzeit; der erste Balken ist die aktuelle Stunde. Dick umrandet ist die **beste Zeit zum Lüften und für Sport**: zwei Stunden zwischen 6 und 22 Uhr mit dem kleinsten Mittel aus AQI und Pollenbelastung (je 2 Körner pro m³ ein Zuschlagspunkt, höchstens 30). **Weitere Werte** sind Schwefeldioxid, Kohlenmonoxid und Staub (inklusive Saharastaub) in µg/m³ mit grober Farbstufe zur Orientierung. Der **Tipp** nennt den **Leitschadstoff**, also den Stoff mit dem höchsten Einzel-Index (bei allen Werten bis 20: „Alles gut“), und die beste Zeit. Die Daten kommen aus derselben Open-Meteo-Abfrage wie bisher, es ist keine zusätzliche Abfrage nötig.
 
 **Navigation:** Hauptscreen → Temperaturverlauf → Biowetter → Allergene → Warnkarte 1 → Luftqualität → Sensoren → Hauptscreen (im Kreis, auch rückwärts). Warnkarte 1 ↔ 2 über den Hub-Button, die Home-Symbole führen zum Hauptscreen, das Zahnrad zum Menü.
 
@@ -110,10 +112,12 @@ Light and dark design (switch in the menu screen). The pictures are taken with `
 | 4 | **Allergens** | pollen load of the 8 allergens (hazel, alder, ash, birch, grass, rye, mugwort, ragweed) for the next 3 hours and for 3 days |
 | 5 | **Warning map 1** | DWD warning map of the federal state with location marker |
 | 6 | **Warning map 2** | list of active DWD warnings as colored cards |
-| 7 | **Air quality** | PM2.5, PM10, NO₂, ozone, color-coded by EU limits |
+| 7 | **Air quality** | AQI arc, PM2.5, PM10, NO₂, ozone (color-coded by EU limits), plus the **next 24 hours** as bars with the best time for airing, **more values** (sulphur dioxide, carbon monoxide, dust) and a **tip** (which pollutant drives the air quality, best time for airing and sport) |
 | 8 | **Sensors** | one tile per sensor (internal sensor, ESPHome/MQTT) with icon, value and status dot |
 | 9 | **Menu** | brightness, pollen/DWD warning, light/dark, version |
 | – | **Pollen warning** | warning screen on high load of the selected allergens |
+
+**Air quality in detail:** the **history** shows the European AQI for the next 24 hours as colored bars (green good to violet extreme) with value and time; the first bar is the current hour. The **best time for airing and sport** has a thick outline: two hours between 6 am and 10 pm with the lowest mean of AQI and pollen load (one penalty point per 2 grains per m³, at most 30). **More values** are sulphur dioxide, carbon monoxide and dust (including Saharan dust) in µg/m³ with a rough color level for orientation. The **tip** names the **leading pollutant**, i.e. the one with the highest single index (everything up to 20: "Alles gut"), and the best time. The data comes from the same Open-Meteo request as before, no additional request is needed.
 
 **Navigation:** main → temperature curve → Biowetter → allergens → warning map 1 → air quality → sensors → main (circular, also backwards). Warning map 1 ↔ 2 via the hub button, the home icons lead to the main screen, the gear to the menu.
 
