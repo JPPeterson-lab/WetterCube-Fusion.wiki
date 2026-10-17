@@ -29,12 +29,13 @@ Die Einstellungen im Einzelnen:
 | **Standort & Region** | Stadt (ohne Umlaute), DWD-Pollenregion |
 | **Warnungen** | Pollenwarnung und DWD-Wetterwarnungen ein/aus, Pollen-Warnschwelle: Gering / Mittel / Hoch (Standard) / Stark |
 | **Hinweise auf dem Hauptscreen** | Sensor-Grenzwert-, Regen-, Frost- und UV-Hinweis der Kachel je ein/aus (Standard: alle an) |
+| **Lüften und Raumklima** | Lüften-Ampel auf der Sensor-Seite ein/aus, **Warnbildschirm** bei zu feuchtem Raum ein/aus (eigener Schalter), Feuchte-Grenze 50–80 % (siehe [Lüften](Lueften)) |
 | **Temperaturverlauf** | Regenbalken unter dem Temperaturdiagramm ein/aus (Standard: an; aus: das Diagramm wird höher) |
 | **Meine Allergene** | Auswahl der Allergene: Pollenwarnung, Pollen-Ampel und die beiden Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
 | **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht** |
 | **Biowetter** | DWD-Zone (A–K), Wetterfühligkeit: 4 wählbare Kategorien für die Biowetter-Kurzübersicht auf dem Hauptscreen |
 | **Ampel-Konfiguration** | Modus der WetterAmpel (Temperatur / Pollen (meine Allergene) / Luftqualität) und Temperaturschwellen für Grün/Gelb/Rot, mit Live-Anzeige, was die Ampel gerade zeigt |
-| **Benachrichtigung aufs Handy (ntfy)** | ein/aus, Server, Thema, optional Zugangstoken, welche Meldungen kommen (Sensor-Grenzwerte), Entwarnung, Testnachricht (siehe unten) |
+| **Benachrichtigung aufs Handy (ntfy)** | ein/aus, Server, Thema, optional Zugangstoken, welche Meldungen kommen (Sensor-Grenzwerte, Lüften-Warnung), Entwarnung, Testnachricht (siehe unten) |
 | **Sensoren** | eigene Seite `/sensoren`: MQTT-Broker, interner Sensor, externe Sensoren auswählen, benennen, korrigieren (siehe [Sensoren](Sensoren)) |
 | **Einstellungen sichern** | „Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort), „Wiederherstellen“ spielt sie ein. Auch Sicherungen des WetterCubePlus werden akzeptiert |
 | **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
@@ -62,6 +63,7 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 | Pollen-Warnschwelle | Hoch |
 | Hinweise (Sensor-Grenzwert, Regen, Frost, UV) | alle an |
 | Benachrichtigung (ntfy) | aus (Server ntfy.sh, Meldungen: Sensor-Grenzwerte, mit Entwarnung) |
+| Lüften-Ampel / Lüften-Warnung / Feuchte-Grenze | Ampel an / Warnung aus / 65 % |
 | Allergene | alle acht gewählt |
 | Ampel | Modus Temperatur, Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
@@ -74,7 +76,7 @@ Unter **Anzeige → Display** wählst du den Nachtmodus: **Aus**, **Feste Uhrzei
 
 ### Benachrichtigung aufs Handy (ntfy)
 
-**ntfy** ist ein kostenloser Dienst, der Nachrichten aufs Handy schickt. Einrichtung: App **ntfy** installieren (Android oder iPhone), auf „+“ tippen und ein **Thema** eintragen, am besten einen langen, nicht erratbaren Namen (zum Beispiel `wettercube-k7x2m9q4`). Dasselbe Thema steht in der WebUI unter **Smart Home → Benachrichtigung aufs Handy**; mit **Testnachricht senden** prüfst du den Weg. Das Thema wirkt wie ein Passwort und steht **nicht in der Einstellungssicherung und nicht im Log**. Für geschützte Themen oder einen eigenen ntfy-Server gibt es Server-Adresse und Zugangstoken (ebenfalls nur auf dem Gerät). Gemeldet wird, was unter „Das wird gemeldet“ eingeschaltet ist, aktuell die **Sensor-Grenzwerte** (mit Titel „Sensor-Alarm: Küche Luftfeuchtigkeit“, Wert und Grenze) und auf Wunsch die **Entwarnung**, wenn der Wert wieder normal ist. Pro Sensor kommt höchstens alle 30 Minuten ein neuer Alarm aufs Handy. Weitere Meldungen (zum Beispiel Lüften, DWD-Warnungen) nutzen später denselben Weg.
+**ntfy** ist ein kostenloser Dienst, der Nachrichten aufs Handy schickt. Einrichtung: App **ntfy** installieren (Android oder iPhone), auf „+“ tippen und ein **Thema** eintragen, am besten einen langen, nicht erratbaren Namen (zum Beispiel `wettercube-k7x2m9q4`). Dasselbe Thema steht in der WebUI unter **Smart Home → Benachrichtigung aufs Handy**; mit **Testnachricht senden** prüfst du den Weg. Das Thema wirkt wie ein Passwort und steht **nicht in der Einstellungssicherung und nicht im Log**. Für geschützte Themen oder einen eigenen ntfy-Server gibt es Server-Adresse und Zugangstoken (ebenfalls nur auf dem Gerät). Gemeldet wird, was unter „Das wird gemeldet“ eingeschaltet ist, aktuell die **Sensor-Grenzwerte** und die **Lüften-Warnung** (mit Titel „Sensor-Alarm: Küche Luftfeuchtigkeit“, Wert und Grenze) und auf Wunsch die **Entwarnung**, wenn der Wert wieder normal ist. Pro Sensor kommt höchstens alle 30 Minuten ein neuer Alarm aufs Handy. Weitere Meldungen (zum Beispiel Lüften, DWD-Warnungen) nutzen später denselben Weg.
 
 
 ---
@@ -147,5 +149,5 @@ Under **Anzeige → Display** you choose the night mode: **off**, **fixed times*
 
 ### Notification to your phone (ntfy)
 
-**ntfy** is a free service that sends messages to your phone. Setup: install the **ntfy** app (Android or iPhone), tap "+" and enter a **topic**, ideally a long name that cannot be guessed (for example `wettercube-k7x2m9q4`). Enter the same topic in the web UI under **Smart Home → Benachrichtigung aufs Handy**; **Testnachricht senden** checks the path. The topic acts like a password and is **not in the settings backup and not in the log**. For protected topics or your own ntfy server there are the server address and access token (also only on the device). What is switched on under "Das wird gemeldet" gets sent, currently the **sensor limits** (titled "Sensor-Alarm: Küche Luftfeuchtigkeit", with value and limit) and, if you like, the **all-clear** when the value is normal again. Per sensor at most one new alarm every 30 minutes reaches the phone. Further messages (for example airing, DWD warnings) will use the same path later.
+**ntfy** is a free service that sends messages to your phone. Setup: install the **ntfy** app (Android or iPhone), tap "+" and enter a **topic**, ideally a long name that cannot be guessed (for example `wettercube-k7x2m9q4`). Enter the same topic in the web UI under **Smart Home → Benachrichtigung aufs Handy**; **Testnachricht senden** checks the path. The topic acts like a password and is **not in the settings backup and not in the log**. For protected topics or your own ntfy server there are the server address and access token (also only on the device). What is switched on under "Das wird gemeldet" gets sent, currently the **sensor limits** and the **airing warning** (titled "Sensor-Alarm: Küche Luftfeuchtigkeit", with value and limit) and, if you like, the **all-clear** when the value is normal again. Per sensor at most one new alarm every 30 minutes reaches the phone. Further messages (for example airing, DWD warnings) will use the same path later.
 

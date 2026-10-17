@@ -54,6 +54,10 @@ topic read +/status
 
 **Sicherung:** Die Sensorliste und die Broker-Adresse stehen in „Einstellungen sichern“, das Passwort nicht.
 
+### Räume für die Lüften-Ampel
+
+Damit die [Lüften-Ampel](Lueften) einen Raum erkennt, brauchen ein Temperatur- und ein Feuchtesensor denselben **Raum** (Spalte „Raum“). Die Ampel erscheint als Streifen oben auf der Sensor-Seite.
+
 ### Grenzwerte und Warnungen
 
 Pro Sensor lässt sich in der Spalte **Warnen unter / über** eine untere und/oder obere Grenze eintragen (zum Beispiel Luftfeuchte über 65 %); leer lassen heißt keine Warnung. Liegt der Wert **mehr als anderthalb Minuten** jenseits der Grenze, beginnt ein Alarm: Die Kachel auf der Sensor-Seite bekommt einen **roten Rand** mit rotem Wert, die **Hinweis-Kachel des Hauptscreens** zeigt den Sensor (Raum, Name, Wert; bei mehreren „+n“) und, wenn ntfy eingerichtet ist, kommt eine **Nachricht aufs Handy** (siehe [Einstellungen](Einstellungen)). Der Alarm endet erst, wenn der Wert um eine kleine Spanne (2 % der Grenze, mindestens 0,3) innerhalb der Grenze liegt, damit er an der Grenze nicht flackert. Schweigt ein Sensor länger als 15 Minuten, gilt sein Alarm nicht mehr. Die Hinweis-Kachel lässt sich unter Anzeige → „Hinweise auf dem Hauptscreen“ abschalten. Das `/log` nennt die Zahl der Grenzwerte und aktiven Alarme.
@@ -111,6 +115,10 @@ Icon, correction, order, calibration, altitude and adding by hand (MQTT topic) a
 The topic of an ESPHome sensor is normally `<node name>/sensor/<name>/state` (payload: the number as text), availability `<node name>/status` (`online`/`offline`). A sensor with no message for 15 minutes or reporting `offline` is treated as unavailable.
 
 **Backup:** the sensor list and the broker address are part of "Einstellungen sichern", the password is not.
+
+### Rooms for the airing traffic light
+
+For the [airing traffic light](Lueften) to recognise a room, a temperature and a humidity sensor need the same **room** (column "Raum"). The traffic light appears as a strip at the top of the sensor page.
 
 ### Limits and warnings
 

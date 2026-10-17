@@ -7,6 +7,7 @@
 * [Einstellungen](Einstellungen)
 * [Screens und Funktionen](Screens-und-Funktionen)
 * [Sensoren](Sensoren)
+* [Lüften und Raumklima](Lueften)
 * [Speicherkarte](Speicherkarte)
 * [Wiederherstellung](Wiederherstellung)
 * [Updates (OTA)](Updates-OTA)
