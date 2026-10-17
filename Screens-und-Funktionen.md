@@ -1,0 +1,147 @@
+# Screens und Funktionen / Screens and features
+
+**[Deutsch](#deutsch) · [English](#english)**
+
+---
+
+## Deutsch
+
+### Bilder
+
+Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mit `/screenshot.bmp`, die farbigen Werte sind Beispieldaten (`/demo`).
+
+![light](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/uebersicht_hell.png?raw=true)
+
+![dark](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/uebersicht_dunkel.png?raw=true)
+
+| Hell | Dunkel |
+|---|---|
+| Hauptscreen<br>![Hauptscreen](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_hell.png?raw=true) | ![Hauptscreen dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_dunkel.png?raw=true) |
+| Temperaturverlauf<br>![Temperaturverlauf](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/verlauf_hell.png?raw=true) | ![Temperaturverlauf dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/verlauf_dunkel.png?raw=true) |
+| Biowetter<br>![Biowetter](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/bio_hell.png?raw=true) | ![Biowetter dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/bio_dunkel.png?raw=true) |
+| Allergene<br>![Allergene](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/allergen_hell.png?raw=true) | ![Allergene dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/allergen_dunkel.png?raw=true) |
+| Warnkarte<br>![Warnkarte](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/karte_hell.png?raw=true) | ![Warnkarte dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/karte_dunkel.png?raw=true) |
+| Luftqualität<br>![Luftqualität](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/luft_hell.png?raw=true) | ![Luftqualität dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/luft_dunkel.png?raw=true) |
+| Sensoren<br>![Sensoren](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/sensoren_hell.png?raw=true) | ![Sensoren dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/sensoren_dunkel.png?raw=true) |
+| Pollenwarnung<br>![Pollenwarnung](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/pollenwarnung_hell.png?raw=true) | ![Pollenwarnung dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/pollenwarnung_dunkel.png?raw=true) |
+| Hauptscreen mit Regenhinweis und Update-Symbol<br>![Hauptscreen mit Regenhinweis und Update-Symbol](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_hell.png?raw=true) | ![Hauptscreen mit Regenhinweis und Update-Symbol dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_dunkel.png?raw=true) |
+| Hauptscreen mit Frost- und UV-Hinweis<br>![Hauptscreen mit Frost- und UV-Hinweis](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_hell.png?raw=true) | ![Hauptscreen mit Frost- und UV-Hinweis dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_dunkel.png?raw=true) |
+| Warnliste<br>![Warnliste](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_hell.png?raw=true) | ![Warnliste dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_dunkel.png?raw=true) |
+
+### Bildschirme
+
+| # | Screen | Inhalt |
+|---|---|---|
+| 1 | **Hauptscreen** | Uhrzeit, Datum, aktuelles Wetter, 4-Stunden-Vorhersage, Wind, Luftdruck, Luftfeuchte, Top-Pollen, Biowetter-Kurzübersicht, Sonnenauf-/-untergang, AQI, UV-Index, Tages-Min/Max; Hinweis-Kachel unter der Uhr, Update-Symbol oben links, DWD-Warn-Button |
+| 2 | **Temperaturverlauf** | Temperatur der nächsten 24 Stunden als Liniendiagramm (Min/Max, Beschriftung alle 4 Stunden), darunter Regenbalken je Stunde mit Summe („Regen: bis 1.2 mm/h, zusammen 3.4 mm“ oder „keiner erwartet“); Regenbalken in der WebUI abschaltbar, dann wird das Diagramm höher |
+| 3 | **Biowetter** | DWD-Biowetter: 7 Kategorien mit Icon, Heute und Morgen je Vormittag/Nachmittag, Werte als farbige Chips (kein Einfluss grau, positiv grün, geringe Belastung gelb, hohe Belastung rot) |
+| 4 | **Allergene** | Pollenbelastung der 8 Allergene (Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia) mit Typ-Icon (Baum, Gras, Kraut) für die nächsten 3 Stunden und für 3 Tage; Werte als Chips: keine grau, gering grün, mittel gelb, hoch orange, stark rot |
+| 5 | **Warnkarte 1** | DWD-Warnkarte des Bundeslandes mit Standort-Marker |
+| 6 | **Warnkarte 2** | Liste der aktiven DWD-Warnungen als farbige Karten |
+| 7 | **Luftqualität** | PM2.5, PM10, NO₂, Ozon, farbkodiert nach EU-Grenzwerten |
+| 8 | **Sensoren** | Kachel je Sensor (interner Sensor, ESPHome/MQTT) mit Icon, Wert und Statuspunkt |
+| 9 | **Menü** | Helligkeit, Pollen-/DWD-Warnung, Hell/Dunkel, Version |
+| – | **Pollenwarnung** | Warnscreen bei hoher Belastung der gewählten Allergene |
+
+**Navigation:** Hauptscreen → Temperaturverlauf → Biowetter → Allergene → Warnkarte 1 → Luftqualität → Sensoren → Hauptscreen (im Kreis, auch rückwärts). Warnkarte 1 ↔ 2 über den Hub-Button, die Home-Symbole führen zum Hauptscreen, das Zahnrad zum Menü.
+
+Der **DWD-Warn-Button** auf dem Hauptscreen erscheint, sobald Warnungen aktiv sind. Antippen öffnet die Warnkarte und bestätigt die Warnung (das beendet auch das Blinken der WetterAmpel).
+
+### Hinweis-Kachel (Regen, Frost, UV)
+
+Unter der Uhr auf dem Hauptscreen sitzt eine farbige Kachel (so breit wie die Uhr) mit bis zu drei Hinweisen. Lange Texte brechen in eine zweite Zeile um:
+
+| Hinweis | Beispiel | Auslöser |
+|---|---|---|
+| Regen | „Regen in 25 Min.“, „Regen noch 10 Min.“, „Es regnet“ | mindestens 0,1 mm je 15 Minuten in den nächsten 3 Stunden (Open-Meteo) |
+| Frost | „Frost ab 03:00, -2 °C“ | 0 °C oder darunter in den nächsten 12 Stunden |
+| UV | „UV hoch (7), Sonnenschutz“ | UV-Index 6 oder höher jetzt oder in den nächsten 3 Stunden |
+
+**Bedienung:** Ein neuer Hinweis lässt die Kachel **blinken**. Antippen **bestätigt** ihn, danach leuchtet die Kachel dauerhaft, solange der Hinweis gilt. Sind mehrere Hinweise aktiv, werden die unbestätigten nacheinander gezeigt (Regen, Frost, UV). Danach bleibt der wichtigste sichtbar (Regen vor Frost vor UV), ein weiteres Antippen wechselt zum nächsten aktiven Hinweis. Ein bestätigter Hinweis blinkt erst wieder, wenn seine Bedingung mindestens 20 Minuten lang weg war. Jeder Hinweis lässt sich in der Web-Oberfläche einzeln abschalten. Eine Vollbild-Regenwarnung gibt es nicht (mehr).
+
+### Datenquellen
+
+| Daten | Quelle | Intervall |
+|---|---|---|
+| Wetter, Vorhersage, Sonne, UV, Regen-Nowcast | [Open-Meteo](https://open-meteo.com) | 10 Min. |
+| Pollen stündlich, Luftqualität | Open-Meteo Air Quality | 60 Min. |
+| Pollenvorhersage (3 Tage) | [DWD Opendata](https://opendata.dwd.de) (`s31fg`) | 60 Min. |
+| Biowetter | DWD Opendata (`biowetter`) | 3 Std. |
+| Wetterwarnungen | DWD GeoServer (WFS) | 15 Min. |
+| Warnkarte | DWD GeoServer (WMS), Niederschlagsradar | 30 Min. |
+
+Alle Daten sind kostenlos und brauchen **keinen API-Schlüssel**.
+
+> **Region:** Warnungen, Biowetter, Pollenflug-Vorhersage und Warnkarte kommen vom Deutschen Wetterdienst und funktionieren nur in Deutschland.
+
+---
+
+## English
+
+### Pictures
+
+Light and dark design (switch in the menu screen). The pictures are taken with `/screenshot.bmp`, the colored values are example data (`/demo`).
+
+![light](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/uebersicht_hell.png?raw=true)
+
+![dark](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/uebersicht_dunkel.png?raw=true)
+
+| Light | Dark |
+|---|---|
+| Main screen<br>![Main screen](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_hell.png?raw=true) | ![Main screen dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_dunkel.png?raw=true) |
+| Temperature curve<br>![Temperature curve](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/verlauf_hell.png?raw=true) | ![Temperature curve dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/verlauf_dunkel.png?raw=true) |
+| Biowetter<br>![Biowetter](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/bio_hell.png?raw=true) | ![Biowetter dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/bio_dunkel.png?raw=true) |
+| Allergens<br>![Allergens](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/allergen_hell.png?raw=true) | ![Allergens dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/allergen_dunkel.png?raw=true) |
+| Warning map<br>![Warning map](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/karte_hell.png?raw=true) | ![Warning map dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/karte_dunkel.png?raw=true) |
+| Air quality<br>![Air quality](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/luft_hell.png?raw=true) | ![Air quality dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/luft_dunkel.png?raw=true) |
+| Sensors<br>![Sensors](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/sensoren_hell.png?raw=true) | ![Sensors dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/sensoren_dunkel.png?raw=true) |
+| Pollen warning<br>![Pollen warning](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/pollenwarnung_hell.png?raw=true) | ![Pollen warning dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/pollenwarnung_dunkel.png?raw=true) |
+| Main screen with rain hint and update icon<br>![Main screen with rain hint and update icon](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_hell.png?raw=true) | ![Main screen with rain hint and update icon dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_dunkel.png?raw=true) |
+| Main screen with frost and UV hint<br>![Main screen with frost and UV hint](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_hell.png?raw=true) | ![Main screen with frost and UV hint dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_dunkel.png?raw=true) |
+| Warning list<br>![Warning list](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_hell.png?raw=true) | ![Warning list dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_dunkel.png?raw=true) |
+
+### Screens
+
+| # | Screen | Content |
+|---|---|---|
+| 1 | **Main screen** | time, date, current weather, 4-hour forecast, wind, pressure, humidity, top pollen, Biowetter summary, sunrise/sunset, AQI, UV index, daily min/max; hint tile below the clock, update icon at the top left, DWD warning button |
+| 2 | **Temperature curve** | temperature of the next 24 hours as a line chart (min/max, label every 4 hours), below it rain bars per hour with the total ("Regen: bis 1.2 mm/h, zusammen 3.4 mm" or "keiner erwartet"); rain bars can be switched off in the web UI, then the chart gets taller |
+| 3 | **Biowetter** | DWD Biowetter: 7 categories with icon, today and tomorrow each morning/afternoon, values as colored chips (no influence gray, positive green, slight load yellow, high load red) |
+| 4 | **Allergens** | pollen load of the 8 allergens (hazel, alder, ash, birch, grass, rye, mugwort, ragweed) for the next 3 hours and for 3 days |
+| 5 | **Warning map 1** | DWD warning map of the federal state with location marker |
+| 6 | **Warning map 2** | list of active DWD warnings as colored cards |
+| 7 | **Air quality** | PM2.5, PM10, NO₂, ozone, color-coded by EU limits |
+| 8 | **Sensors** | one tile per sensor (internal sensor, ESPHome/MQTT) with icon, value and status dot |
+| 9 | **Menu** | brightness, pollen/DWD warning, light/dark, version |
+| – | **Pollen warning** | warning screen on high load of the selected allergens |
+
+**Navigation:** main → temperature curve → Biowetter → allergens → warning map 1 → air quality → sensors → main (circular, also backwards). Warning map 1 ↔ 2 via the hub button, the home icons lead to the main screen, the gear to the menu.
+
+The **DWD warning button** on the main screen appears as soon as warnings are active. Tapping it opens the warning map and acknowledges the warning (which also stops the blinking of the WetterAmpel).
+
+### Hint tile (rain, frost, UV)
+
+A colored tile below the clock on the main screen (as wide as the clock) shows up to three hints. Long texts wrap onto a second line:
+
+| Hint | Example | Trigger |
+|---|---|---|
+| Rain | "Regen in 25 Min.", "Regen noch 10 Min.", "Es regnet" | at least 0.1 mm per 15 minutes within the next 3 hours (Open-Meteo) |
+| Frost | "Frost ab 03:00, -2 °C" | 0 °C or below within the next 12 hours |
+| UV | "UV hoch (7), Sonnenschutz" | UV index 6 or higher now or within the next 3 hours |
+
+**Operation:** A new hint makes the tile **blink**. Tapping **acknowledges** it, after which the tile stays lit as long as the hint applies. If several hints are active, the unacknowledged ones are shown one after another (rain, frost, UV). After that the most important one stays visible (rain before frost before UV), and another tap switches to the next active hint. An acknowledged hint only blinks again after its condition has been gone for at least 20 minutes. Each hint can be switched off individually in the web interface. There is no full-screen rain warning (any more).
+
+### Data sources
+
+| Data | Source | Interval |
+|---|---|---|
+| Weather, forecast, sun, UV, rain nowcast | [Open-Meteo](https://open-meteo.com) | 10 min |
+| Hourly pollen, air quality | Open-Meteo Air Quality | 60 min |
+| Pollen forecast (3 days) | [DWD Opendata](https://opendata.dwd.de) (`s31fg`) | 60 min |
+| Biowetter | DWD Opendata (`biowetter`) | 3 h |
+| Weather warnings | DWD GeoServer (WFS) | 15 min |
+| Warning map | DWD GeoServer (WMS), precipitation radar | 30 min |
+
+All data is free and needs **no API key**.
+
+> **Region:** warnings, Biowetter, the pollen-flight forecast and the warning map come from the German Weather Service and only work in Germany.

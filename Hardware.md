@@ -1,0 +1,75 @@
+# Hardware
+
+**[Deutsch](#deutsch) · [English](#english)**
+
+---
+
+## Deutsch
+
+Fusion braucht **keine Verkabelung**: Display, Touch und Backlight-Steuerung sitzen fest auf dem Board.
+
+### Zielboard: Waveshare ESP32-P4-WIFI6-Touch-LCD-7B
+
+| Komponente | Typ |
+|---|---|
+| Hauptprozessor | ESP32-P4 (RISC-V, zwei schnelle Kerne plus ein Low-Power-Kern), **32 MB PSRAM** im Gehäuse, **32 MB Flash** |
+| WLAN/Bluetooth | ESP32-C6 als Zusatzchip (Wi-Fi 6, Bluetooth 5 LE), angebunden über ESP-Hosted/`esp_wifi_remote` |
+| Display | 7" IPS, **1024×600**, **MIPI-DSI** |
+| Touch | kapazitiv, 5 Punkte |
+| Weiteres | USB 2.0 OTG, SDIO-3.0-TF-Kartenslot, Mikrofone, Lautsprecher-Anschluss, RTC-Batterie, 2×12-GPIO-Leiste, RS485, CAN, I²C, UART, MIPI-CSI |
+
+Stand: Das Board ist bestellt, die Inbetriebnahme folgt. Bis dahin wird auf dem S3 entwickelt.
+
+### Entwicklungsboard: Waveshare ESP32-S3-Touch-LCD-7B
+
+| Komponente | Typ |
+|---|---|
+| Mikrocontroller | ESP32-S3, **16 MB Flash**, **8 MB OPI-PSRAM** |
+| Display | 7", **1024×600**, 16-Bit-RGB-Interface |
+| Touch | GT911 (I²C), kapazitiv |
+| Backlight | PWM über einen I²C-IO-Expander |
+
+### Stromversorgung
+
+Per **USB-C**. Wegen Display, Backlight und den Stromspitzen beim WLAN-Senden empfiehlt sich ein **Netzteil mit mindestens 5 V / 2 A** und ein **kurzes, dickes Kabel**. Ein schwaches Netzteil oder Kabel kann zu WLAN-Fehlern oder einem Brownout-Reset führen (siehe [Diagnose](Diagnose-und-Fehlersuche)).
+
+### Hinweise
+
+- Die Ausgabe im Seriellen Monitor (115200 Baud) kommt über den USB-Anschluss des Boards (`/dev/cu.usbmodem…`); dort wird auch geflasht.
+- Wegen der Speicherbandbreite wird auf dem S3 im Teilrendering gezeichnet (siehe [Entwicklung](Entwicklung)); auf dem P4 mit DSI-Framebuffer und 32 MB PSRAM voraussichtlich nicht mehr nötig.
+
+---
+
+## English
+
+Fusion needs **no wiring**: display, touch and backlight control are built onto the board.
+
+### Target board: Waveshare ESP32-P4-WIFI6-Touch-LCD-7B
+
+| Component | Type |
+|---|---|
+| Main processor | ESP32-P4 (RISC-V, two fast cores plus one low-power core), **32 MB PSRAM** in the package, **32 MB flash** |
+| Wi-Fi/Bluetooth | ESP32-C6 as a co-processor (Wi-Fi 6, Bluetooth 5 LE), connected via ESP-Hosted/`esp_wifi_remote` |
+| Display | 7" IPS, **1024×600**, **MIPI-DSI** |
+| Touch | capacitive, 5 points |
+| More | USB 2.0 OTG, SDIO 3.0 TF card slot, microphones, speaker header, RTC battery, 2×12 GPIO header, RS485, CAN, I²C, UART, MIPI-CSI |
+
+Status: the board is ordered, bring-up follows. Until then development happens on the S3.
+
+### Development board: Waveshare ESP32-S3-Touch-LCD-7B
+
+| Component | Type |
+|---|---|
+| Microcontroller | ESP32-S3, **16 MB flash**, **8 MB OPI PSRAM** |
+| Display | 7", **1024×600**, 16-bit RGB interface |
+| Touch | GT911 (I²C), capacitive |
+| Backlight | PWM through an I²C IO expander |
+
+### Power supply
+
+Via **USB-C**. Because of the display, the backlight and the current peaks when transmitting over Wi-Fi, a **power supply of at least 5 V / 2 A** and a **short, thick cable** are recommended. A weak supply or cable can cause Wi-Fi failures or a brownout reset (see [Diagnostics](Diagnose-und-Fehlersuche)).
+
+### Notes
+
+- Serial monitor output (115200 baud) comes through the board's USB port (`/dev/cu.usbmodem…`); that is also where it is flashed.
+- Because of memory bandwidth the S3 draws with partial rendering (see [Development](Entwicklung)); on the P4 with a DSI framebuffer and 32 MB PSRAM this is expected to be unnecessary.
