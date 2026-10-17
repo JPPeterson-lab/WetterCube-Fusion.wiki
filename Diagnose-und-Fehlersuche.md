@@ -59,6 +59,19 @@ Darunter stehen die letzten 40 Ereignisse, neueste zuerst, mit Uhrzeit (oder Sek
 | `[OTA] Lade …`, `… Bytes geschrieben, Neustart` | Update läuft bzw. ist fertig |
 | `[OTA] Fehler: …` | Update fehlgeschlagen |
 
+### Absturz-Aufzeichnung
+
+Stürzt das Gerät ab (Panic), merkt es sich Ursache, Aufgabe und Rücksprung-Adressen und schreibt sie beim nächsten Start ins `/log` und auf die Speicherkarte, zum Beispiel:
+
+```
+[Boot] v0.9.4, Neustart-Grund: ABSTURZ (Panic)
+[Boot] Zuletzt aktiv vor dem Neustart: UI: Temperaturverlauf
+[Absturz] LoadProhibited, Aufgabe 'main', Adresse 0x4200c9b5, Ausnahme 28
+[Absturz] Rücksprünge: 0x4200c9b5 0x420364ae 0x420c9d1c ...
+```
+
+Wer einen Absturz melden will, kopiert die Zeilen mit `[Boot]` und `[Absturz]` in das [Issue](https://github.com/JPPeterson-lab/WetterCube-Fusion/issues). Mit den Adressen lässt sich der Absturz bis auf die Zeile im Programm zurückverfolgen. Die Aufzeichnung gibt es ab Version 0.9.4 (bei Abstürzen davor steht nur „Zuletzt aktiv vor dem Neustart“). Zum Prüfen der Aufzeichnung löst `POST /api/absturztest?ja=1` absichtlich einen Absturz aus.
+
 ### Serieller Monitor
 
 Alle Log-Meldungen erscheinen zusätzlich im Seriellen Monitor (115200 Baud, Ausgabe über den USB-UART des Boards). Nach dem Öffnen das Board einmal neu starten, damit die Meldungen vom Start an sichtbar sind.
@@ -132,6 +145,19 @@ Below are the last 40 events, newest first, with time (or seconds since start wh
 | `[Update] Pruefung: installiert …, verfuegbar …` | version check (see [Updates](Updates-OTA)) |
 | `[OTA] Lade …`, `… Bytes geschrieben, Neustart` | update running / finished |
 | `[OTA] Fehler: …` | update failed |
+
+### Crash record
+
+If the device crashes (panic), it remembers the cause, task and return addresses and writes them to `/log` and the memory card at the next start, for example:
+
+```
+[Boot] v0.9.4, Neustart-Grund: ABSTURZ (Panic)
+[Boot] Zuletzt aktiv vor dem Neustart: UI: Temperaturverlauf
+[Absturz] LoadProhibited, Aufgabe 'main', Adresse 0x4200c9b5, Ausnahme 28
+[Absturz] Rücksprünge: 0x4200c9b5 0x420364ae 0x420c9d1c ...
+```
+
+To report a crash, copy the lines with `[Boot]` and `[Absturz]` into the [issue](https://github.com/JPPeterson-lab/WetterCube-Fusion/issues). With the addresses the crash can be traced back to the line in the program. The record exists from version 0.9.4 (for earlier crashes only "Zuletzt aktiv vor dem Neustart" is shown). To check the record, `POST /api/absturztest?ja=1` triggers a crash on purpose.
 
 ### Serial monitor
 
