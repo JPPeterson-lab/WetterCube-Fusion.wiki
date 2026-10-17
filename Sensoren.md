@@ -54,6 +54,10 @@ topic read +/status
 
 **Sicherung:** Die Sensorliste und die Broker-Adresse stehen in „Einstellungen sichern“, das Passwort nicht.
 
+### Grenzwerte und Warnungen
+
+Pro Sensor lässt sich in der Spalte **Warnen unter / über** eine untere und/oder obere Grenze eintragen (zum Beispiel Luftfeuchte über 65 %); leer lassen heißt keine Warnung. Liegt der Wert **mehr als anderthalb Minuten** jenseits der Grenze, beginnt ein Alarm: Die Kachel auf der Sensor-Seite bekommt einen **roten Rand** mit rotem Wert, die **Hinweis-Kachel des Hauptscreens** zeigt den Sensor (Raum, Name, Wert; bei mehreren „+n“) und, wenn ntfy eingerichtet ist, kommt eine **Nachricht aufs Handy** (siehe [Einstellungen](Einstellungen)). Der Alarm endet erst, wenn der Wert um eine kleine Spanne (2 % der Grenze, mindestens 0,3) innerhalb der Grenze liegt, damit er an der Grenze nicht flackert. Schweigt ein Sensor länger als 15 Minuten, gilt sein Alarm nicht mehr. Die Hinweis-Kachel lässt sich unter Anzeige → „Hinweise auf dem Hauptscreen“ abschalten. Das `/log` nennt die Zahl der Grenzwerte und aktiven Alarme.
+
 ### Sensor-Seite
 
 Die Seite „Sensoren“ (nach der Luftqualität) zeigt je Kachel entweder einen einzelnen Sensor mit **Icon, Name, Raum, Wert und Statuspunkt** oder, wenn du Sensoren in der WebUI zusammengefasst hast, einen **Kachel-Namen mit einer Zeile je Wert** (Icon, Name, Wert). Der Statuspunkt ist grün, wenn alle Werte der Kachel aktuell sind, rot, wenn mindestens einer offline oder veraltet ist, grau, solange noch nichts empfangen wurde. Bis zu 16 Sensoren passen; ab neun Kacheln werden sie kompakt, Kacheln mit mehreren Werten dürfen höher sein. In der WebUI lässt sich pro Sensor das **Icon** wählen (Thermometer, Luftfeuchte, Luftdruck, Wind, Pollen, UV, Regentropfen, …), sonst wählt die Firmware es nach der Einheit.
@@ -107,6 +111,10 @@ Icon, correction, order, calibration, altitude and adding by hand (MQTT topic) a
 The topic of an ESPHome sensor is normally `<node name>/sensor/<name>/state` (payload: the number as text), availability `<node name>/status` (`online`/`offline`). A sensor with no message for 15 minutes or reporting `offline` is treated as unavailable.
 
 **Backup:** the sensor list and the broker address are part of "Einstellungen sichern", the password is not.
+
+### Limits and warnings
+
+In the column **Warnen unter / über** (warn below / above) you can enter a lower and/or upper limit per sensor (for example humidity above 65 %); leaving it empty means no warning. If the value is beyond the limit for **more than a minute and a half**, an alarm starts: the tile on the sensor page gets a **red border** with a red value, the **hint tile of the main screen** shows the sensor (room, name, value; "+n" for several) and, if ntfy is set up, a **message reaches your phone** (see [Einstellungen](Einstellungen)). The alarm only ends when the value is a small margin inside the limit (2 % of the limit, at least 0.3), so it does not flicker at the limit. If a sensor is silent for more than 15 minutes, its alarm no longer applies. The hint tile can be switched off under Anzeige → "Hinweise auf dem Hauptscreen". `/log` shows the number of limits and active alarms.
 
 ### Sensor page
 

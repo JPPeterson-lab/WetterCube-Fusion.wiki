@@ -28,12 +28,13 @@ Die Einstellungen im Einzelnen:
 |---|---|
 | **Standort & Region** | Stadt (ohne Umlaute), DWD-Pollenregion |
 | **Warnungen** | Pollenwarnung und DWD-Wetterwarnungen ein/aus, Pollen-Warnschwelle: Gering / Mittel / Hoch (Standard) / Stark |
-| **Hinweise auf dem Hauptscreen** | Regen-, Frost- und UV-Hinweis der Kachel je ein/aus (Standard: alle an) |
+| **Hinweise auf dem Hauptscreen** | Sensor-Grenzwert-, Regen-, Frost- und UV-Hinweis der Kachel je ein/aus (Standard: alle an) |
 | **Temperaturverlauf** | Regenbalken unter dem Temperaturdiagramm ein/aus (Standard: an; aus: das Diagramm wird höher) |
 | **Meine Allergene** | Auswahl der Allergene: Pollenwarnung, Pollen-Ampel und die beiden Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
-| **Display** | Helligkeit 10–100 %, Dimm-Timeout, Nachtmodus (Von/Bis, eigene Nacht-Helligkeit 0–50 %) |
+| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht** |
 | **Biowetter** | DWD-Zone (A–K), Wetterfühligkeit: 4 wählbare Kategorien für die Biowetter-Kurzübersicht auf dem Hauptscreen |
 | **Ampel-Konfiguration** | Modus der WetterAmpel (Temperatur / Pollen (meine Allergene) / Luftqualität) und Temperaturschwellen für Grün/Gelb/Rot, mit Live-Anzeige, was die Ampel gerade zeigt |
+| **Benachrichtigung aufs Handy (ntfy)** | ein/aus, Server, Thema, optional Zugangstoken, welche Meldungen kommen (Sensor-Grenzwerte), Entwarnung, Testnachricht (siehe unten) |
 | **Sensoren** | eigene Seite `/sensoren`: MQTT-Broker, interner Sensor, externe Sensoren auswählen, benennen, korrigieren (siehe [Sensoren](Sensoren)) |
 | **Einstellungen sichern** | „Einstellungen herunterladen“ speichert alle Einstellungen als Datei (ohne WLAN-Passwort), „Wiederherstellen“ spielt sie ein. Auch Sicherungen des WetterCubePlus werden akzeptiert |
 | **WLAN** | „WLAN ändern“ für neue Zugangsdaten |
@@ -56,15 +57,25 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 |---|---|
 | Helligkeit | 80 % |
 | Dimm-Timeout | 3 Minuten |
-| Nachtmodus | aus (22:00 bis 06:00, Nacht-Helligkeit 10 %) |
+| Nachtmodus | aus (bei „Feste Uhrzeiten“ 22:00 bis 06:00, bei „Sonne“ 30 Minuten nach Sonnenuntergang bis Sonnenaufgang; Nacht-Helligkeit 10 %, dunkles Design aus) |
 | Pollenwarnung / DWD-Warnungen | an |
 | Pollen-Warnschwelle | Hoch |
-| Hinweise (Regen, Frost, UV) | alle an |
+| Hinweise (Sensor-Grenzwert, Regen, Frost, UV) | alle an |
+| Benachrichtigung (ntfy) | aus (Server ntfy.sh, Meldungen: Sensor-Grenzwerte, mit Entwarnung) |
 | Allergene | alle acht gewählt |
 | Ampel | Modus Temperatur, Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
 
 Alle Einstellungen bleiben bei Firmware-Updates erhalten. Sie gehen nur verloren, wenn der gesamte Flash gelöscht wird (z. B. Web-Installer oder „Erase All Flash“). Tipp: Vorher **Einstellungen herunterladen**, danach mit **Wiederherstellen** wieder einspielen (nur das WLAN muss neu eingerichtet werden).
+
+### Tag- und Nachtmodus
+
+Unter **Anzeige → Display** wählst du den Nachtmodus: **Aus**, **Feste Uhrzeiten** (Von/Bis) oder **Nach Sonnenuntergang und Sonnenaufgang**. Im Sonnenmodus beginnt die Nacht eine einstellbare Zahl Minuten nach dem Sonnenuntergang (Standard 30) und endet eine einstellbare Zahl Minuten nach dem Sonnenaufgang (Standard 0, auch negative Werte sind möglich). Die Sonnenzeiten holt das Gerät mit den Wetterdaten; solange sie fehlen, gelten die festen Uhrzeiten. Unter dem Auswahlfeld steht, welche Zeiten heute gelten. Nachts wird das Display auf die Nacht-Helligkeit gedimmt und hellt nur durch die Uhrzeit wieder auf. Ein **eigener Schalter** („Nachts dunkles Design“) stellt in der Nacht zusätzlich das dunkle Design ein und danach wieder das vorherige; eine Umstellung von Hand während der Nacht bleibt bis zum nächsten Übergang erhalten.
+
+### Benachrichtigung aufs Handy (ntfy)
+
+**ntfy** ist ein kostenloser Dienst, der Nachrichten aufs Handy schickt. Einrichtung: App **ntfy** installieren (Android oder iPhone), auf „+“ tippen und ein **Thema** eintragen, am besten einen langen, nicht erratbaren Namen (zum Beispiel `wettercube-k7x2m9q4`). Dasselbe Thema steht in der WebUI unter **Smart Home → Benachrichtigung aufs Handy**; mit **Testnachricht senden** prüfst du den Weg. Das Thema wirkt wie ein Passwort und steht **nicht in der Einstellungssicherung und nicht im Log**. Für geschützte Themen oder einen eigenen ntfy-Server gibt es Server-Adresse und Zugangstoken (ebenfalls nur auf dem Gerät). Gemeldet wird, was unter „Das wird gemeldet“ eingeschaltet ist, aktuell die **Sensor-Grenzwerte** (mit Titel „Sensor-Alarm: Küche Luftfeuchtigkeit“, Wert und Grenze) und auf Wunsch die **Entwarnung**, wenn der Wert wieder normal ist. Pro Sensor kommt höchstens alle 30 Minuten ein neuer Alarm aufs Handy. Weitere Meldungen (zum Beispiel Lüften, DWD-Warnungen) nutzen später denselben Weg.
+
 
 ---
 
@@ -95,7 +106,7 @@ The settings in detail:
 | **Hints on the main screen** | rain, frost and UV hint of the tile, each on/off (default: all on) |
 | **Temperature curve** | rain bars below the temperature chart on/off (default: on; off: the chart gets taller) |
 | **My allergens** | choose the allergens: the pollen warning, the pollen traffic light and the two pollens on the main screen consider only the selected ones |
-| **Display** | brightness 10–100 %, dim timeout, night mode (from/to, own night brightness 0–50 %) |
+| **Display** | brightness 10–100 %, dim timeout, **day and night mode**: off, fixed times (from/to) or **after sunset until sunrise** (start and end shiftable in minutes), own night brightness 0–50 %, separate switch for a **dark theme at night** |
 | **Biowetter (health weather)** | DWD zone (A–K), weather sensitivity: 4 selectable categories for the Biowetter summary on the main screen |
 | **Traffic-light configuration** | mode of the WetterAmpel (temperature / pollen (my allergens) / air quality) and temperature thresholds for green/yellow/red, with live display of what the light currently shows |
 | **Sensors** | own page `/sensoren`: MQTT broker, internal sensor, select, name and correct external sensors (see [Sensors](Sensoren)) |
@@ -120,7 +131,7 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 |---|---|
 | Brightness | 80 % |
 | Dim timeout | 3 minutes |
-| Night mode | off (22:00 to 06:00, night brightness 10 %) |
+| Night mode | off (with "fixed times" 22:00 to 06:00, with "sun" 30 minutes after sunset until sunrise; night brightness 10 %, dark theme off) |
 | Pollen warning / DWD warnings | on |
 | Pollen threshold | high |
 | Hints (rain, frost, UV) | all on |
@@ -129,3 +140,12 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 | Biowetter zone | A |
 
 All settings are kept across firmware updates. They are only lost when the entire flash is erased (e.g. web installer or "Erase All Flash"). Tip: first use **Einstellungen herunterladen**; afterwards **Wiederherstellen** brings them back (only the Wi-Fi has to be set up again).
+
+### Day and night mode
+
+Under **Anzeige → Display** you choose the night mode: **off**, **fixed times** (from/to) or **after sunset until sunrise**. In sun mode the night starts an adjustable number of minutes after sunset (default 30) and ends an adjustable number of minutes after sunrise (default 0, negative values are possible). The device gets the sun times with the weather data; while they are missing, the fixed times apply. Below the selection it shows which times apply today. At night the display is dimmed to the night brightness and only wakes up with the time of day. A **separate switch** ("dark theme at night") also switches to the dark theme at night and back to the previous one afterwards; a change by hand during the night stays until the next transition.
+
+### Notification to your phone (ntfy)
+
+**ntfy** is a free service that sends messages to your phone. Setup: install the **ntfy** app (Android or iPhone), tap "+" and enter a **topic**, ideally a long name that cannot be guessed (for example `wettercube-k7x2m9q4`). Enter the same topic in the web UI under **Smart Home → Benachrichtigung aufs Handy**; **Testnachricht senden** checks the path. The topic acts like a password and is **not in the settings backup and not in the log**. For protected topics or your own ntfy server there are the server address and access token (also only on the device). What is switched on under "Das wird gemeldet" gets sent, currently the **sensor limits** (titled "Sensor-Alarm: Küche Luftfeuchtigkeit", with value and limit) and, if you like, the **all-clear** when the value is normal again. Per sensor at most one new alarm every 30 minutes reaches the phone. Further messages (for example airing, DWD warnings) will use the same path later.
+
