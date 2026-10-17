@@ -49,17 +49,23 @@ Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mi
 
 Der **DWD-Warn-Button** auf dem Hauptscreen erscheint, sobald Warnungen aktiv sind. Antippen öffnet die Warnkarte und bestätigt die Warnung (das beendet auch das Blinken der WetterAmpel).
 
-### Hinweis-Kachel (Regen, Frost, UV)
+### Hinweis-Kachel (Sensor-Alarm, Regen, Frost, UV, Hitze, Luftdruck, Gießen)
 
-Unter der Uhr auf dem Hauptscreen sitzt eine farbige Kachel (so breit wie die Uhr) mit bis zu drei Hinweisen. Lange Texte brechen in eine zweite Zeile um:
+Unter der Uhr auf dem Hauptscreen sitzt eine farbige Kachel (so breit wie die Uhr) mit den aktiven Hinweisen. Lange Texte brechen in eine zweite Zeile um:
 
 | Hinweis | Beispiel | Auslöser |
 |---|---|---|
 | Regen | „Regen in 25 Min.“, „Regen noch 10 Min.“, „Es regnet“ | mindestens 0,1 mm je 15 Minuten in den nächsten 3 Stunden (Open-Meteo) |
 | Frost | „Frost ab 03:00, -2 °C“ | 0 °C oder darunter in den nächsten 12 Stunden |
 | UV | „UV hoch (7), Sonnenschutz“ | UV-Index 6 oder höher jetzt oder in den nächsten 3 Stunden |
+| Sensor-Alarm | „Küche Luftfeuchtigkeit“ und darunter „71 %“ | ein Sensor liegt über oder unter seiner Grenze (siehe [Sensoren](Sensoren)) |
+| Hitze | „Heißer Tag (28 °C, UV 7)“ und „Rollläden und Sonnenschutz“ | Tageshöchsttemperatur ab der einstellbaren Schwelle (Standard 27 °C) und UV 6 oder mehr, tagsüber von 7 bis 17 Uhr |
+| Luftdruck | „Luftdruck fällt schnell“ und „-4.5 hPa in 3 Stunden“ | der Luftdruck ist in den letzten 3 Stunden um 4 hPa oder mehr gefallen (Wetterumschwung) |
+| Gießen | „Garten: Gießen lohnt sich“ und „nur 1 mm Regen in 3 Tagen“ | April bis September, unter 3 mm Regen in den letzten 3 Tagen, weniger als 2 mm heute und morgen, mindestens 18 °C; standardmäßig **aus** |
 
-**Bedienung:** Ein neuer Hinweis lässt die Kachel **blinken**. Antippen **bestätigt** ihn, danach leuchtet die Kachel dauerhaft, solange der Hinweis gilt. Sind mehrere Hinweise aktiv, werden die unbestätigten nacheinander gezeigt (Regen, Frost, UV). Danach bleibt der wichtigste sichtbar (Regen vor Frost vor UV), ein weiteres Antippen wechselt zum nächsten aktiven Hinweis. Ein bestätigter Hinweis blinkt erst wieder, wenn seine Bedingung mindestens 20 Minuten lang weg war. Jeder Hinweis lässt sich in der Web-Oberfläche einzeln abschalten. Eine Vollbild-Regenwarnung gibt es nicht (mehr).
+Zusätzlich zeigt der **Luftdruck** auf dem Hauptscreen einen kleinen **Trendpfeil** (nach oben grün = steigt, nach rechts grau = gleichbleibend, nach unten gelb oder rot = fällt bzw. fällt schnell), Schwellen 1,5 hPa und 4 hPa in 3 Stunden. Alle Hinweise lassen sich einzeln unter Anzeige → „Hinweise auf dem Hauptscreen“ ein- und ausschalten.
+
+**Bedienung:** Ein neuer Hinweis lässt die Kachel **blinken**. Antippen **bestätigt** ihn, danach leuchtet die Kachel dauerhaft, solange der Hinweis gilt. Sind mehrere Hinweise aktiv, werden die unbestätigten nacheinander gezeigt (Sensor-Alarm, Regen, Frost, UV, Hitze, Luftdruck, Gießen). Danach bleibt der wichtigste sichtbar (Regen vor Frost vor UV), ein weiteres Antippen wechselt zum nächsten aktiven Hinweis. Ein bestätigter Hinweis blinkt erst wieder, wenn seine Bedingung mindestens 20 Minuten lang weg war. Jeder Hinweis lässt sich in der Web-Oberfläche einzeln abschalten. Eine Vollbild-Regenwarnung gibt es nicht (mehr).
 
 ### Datenquellen
 
@@ -123,15 +129,21 @@ Light and dark design (switch in the menu screen). The pictures are taken with `
 
 The **DWD warning button** on the main screen appears as soon as warnings are active. Tapping it opens the warning map and acknowledges the warning (which also stops the blinking of the WetterAmpel).
 
-### Hint tile (rain, frost, UV)
+### Hint tile (sensor alarm, rain, frost, UV, heat, pressure, watering)
 
-A colored tile below the clock on the main screen (as wide as the clock) shows up to three hints. Long texts wrap onto a second line:
+A colored tile below the clock on the main screen (as wide as the clock) shows the active hints. Long texts wrap onto a second line:
 
 | Hint | Example | Trigger |
 |---|---|---|
 | Rain | "Regen in 25 Min.", "Regen noch 10 Min.", "Es regnet" | at least 0.1 mm per 15 minutes within the next 3 hours (Open-Meteo) |
 | Frost | "Frost ab 03:00, -2 °C" | 0 °C or below within the next 12 hours |
 | UV | "UV hoch (7), Sonnenschutz" | UV index 6 or higher now or within the next 3 hours |
+| Sensor alarm | "Küche Luftfeuchtigkeit" and below it "71 %" | a sensor is above or below its limit (see [Sensoren](Sensoren)) |
+| Heat | "Heißer Tag (28 °C, UV 7)" and "Rollläden und Sonnenschutz" | daily maximum temperature from the adjustable threshold (default 27 °C) and UV 6 or more, by day from 7 am to 5 pm |
+| Pressure | "Luftdruck fällt schnell" and "-4.5 hPa in 3 Stunden" | air pressure fell by 4 hPa or more in the last 3 hours (weather change) |
+| Watering | "Garten: Gießen lohnt sich" and "nur 1 mm Regen in 3 Tagen" | April to September, under 3 mm rain in the last 3 days, less than 2 mm today and tomorrow, at least 18 °C; **off** by default |
+
+In addition the **air pressure** on the main screen shows a small **trend arrow** (up green = rising, right gray = steady, down yellow or red = falling or falling fast), thresholds 1.5 hPa and 4 hPa in 3 hours. All hints can be switched on and off individually under Anzeige → "Hinweise auf dem Hauptscreen".
 
 **Operation:** A new hint makes the tile **blink**. Tapping **acknowledges** it, after which the tile stays lit as long as the hint applies. If several hints are active, the unacknowledged ones are shown one after another (rain, frost, UV). After that the most important one stays visible (rain before frost before UV), and another tap switches to the next active hint. An acknowledged hint only blinks again after its condition has been gone for at least 20 minutes. Each hint can be switched off individually in the web interface. There is no full-screen rain warning (any more).
 

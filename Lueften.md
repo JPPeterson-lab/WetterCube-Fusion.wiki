@@ -25,6 +25,10 @@ Jeder Raum braucht einen **Temperatursensor (°C) und einen Feuchtesensor (%) mi
 
 Rechnerisch: Aus Temperatur und relativer Feuchte wird die **absolute Feuchte** (Gramm Wasser pro m³) und der **Taupunkt** berechnet (Magnus-Formel). Ein Raum zählt als „erhöht“ ab **Grenze − 5 %**, als „hoch“ ab der **Feuchte-Grenze** (Standard 65 %, einstellbar 50 bis 80 %) und als **Schimmelgefahr** ab **Grenze + 10 Punkten**. Draußen sperrt eine **schlechte Luftqualität** (europäischer AQI über 60) und eine **hohe Pollenbelastung** (nach deiner Pollenwarnung und deinen Allergenen) das Lüften.
 
+### Kühllüften im Sommer
+
+Ist kein Raum zu feucht, aber ein Raum **warm** (ab der einstellbaren Raumtemperatur, Standard 24 °C), meldet die Ampel: **„Fenster auf: draußen kühler“** (draußen mindestens 2 °C kühler als der wärmste Raum) oder **„Fenster und Rollläden zu“** (draußen nicht kühler). Sperren Luftqualität oder Pollen das Lüften, gilt „Fenster besser geschlossen“. Ein-/ausschaltbar unter Anzeige → Lüften und Raumklima (Kühllüften).
+
 ### Die Warnung
 
 Ist die Warnung eingeschaltet und liegt ein Raum **15 Minuten** über der Feuchte-Grenze (bei Schimmelgefahr schon nach **5 Minuten**), erscheint ein **Warnbildschirm** (petrolblau, blinkend) mit dem Raum, der Feuchte, dem Taupunkt und einem Rat, zum Beispiel „Jetzt lüften: draußen ist es trockener“ oder „Lüften bringt jetzt wenig. Besser heizen oder entfeuchten“. Bis zu drei Räume stehen untereinander. **Antippen bestätigt** die Warnung. Sie kommt einmal je Phase wieder, wenn alle Räume mindestens 20 Minuten in Ordnung waren oder nach 6 Stunden, wenn das Problem bleibt. Die Haltezeit sorgt dafür, dass Duschen und Kochen keinen Alarm auslösen. Ist der Raum wieder in Ordnung, schließt sich der Warnbildschirm von selbst.
@@ -53,6 +57,10 @@ Each room needs a **temperature sensor (°C) and a humidity sensor (%) with the 
 | ⚪ **Lüften: keine Raumdaten** (no room data) | No room has temperature and humidity sensor with the same room name |
 
 How it is calculated: the **absolute humidity** (grams of water per m³) and the **dew point** are computed from temperature and relative humidity (Magnus formula). A room counts as "raised" from **limit − 5 %**, as "high" from the **humidity limit** (default 65 %, adjustable 50 to 80 %) and as **mold risk** from **limit + 10 points**. Outside, **bad air quality** (European AQI above 60) and **high pollen load** (according to your pollen warning and allergens) block airing.
+
+### Cool airing in summer
+
+If no room is too humid but a room is **warm** (from the adjustable room temperature, default 24 °C), the traffic light says **"Fenster auf: draußen kühler"** (windows open: outside at least 2 °C cooler than the warmest room) or **"Fenster und Rollläden zu"** (windows and shutters closed: outside not cooler). If air quality or pollen block airing, "Fenster besser geschlossen" applies. Switchable under Anzeige → Lüften und Raumklima (Kühllüften).
 
 ### The warning
 

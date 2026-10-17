@@ -28,11 +28,11 @@ Die Einstellungen im Einzelnen:
 |---|---|
 | **Standort & Region** | Stadt (ohne Umlaute), DWD-Pollenregion |
 | **Warnungen** | Pollenwarnung und DWD-Wetterwarnungen ein/aus, Pollen-Warnschwelle: Gering / Mittel / Hoch (Standard) / Stark |
-| **Hinweise auf dem Hauptscreen** | Sensor-Grenzwert-, Regen-, Frost- und UV-Hinweis der Kachel je ein/aus (Standard: alle an) |
-| **Lüften und Raumklima** | Lüften-Ampel auf der Sensor-Seite ein/aus, **Warnbildschirm** bei zu feuchtem Raum ein/aus (eigener Schalter), Feuchte-Grenze 50–80 % (siehe [Lüften](Lueften)) |
+| **Hinweise auf dem Hauptscreen** | Sensor-Grenzwert-, Wetterumschwung-, Hitze- (mit einstellbarer Temperatur-Schwelle), Gießen-, Regen-, Frost- und UV-Hinweis der Kachel je ein/aus (Standard: alle an, Gießen aus) |
+| **Lüften und Raumklima** | Lüften-Ampel auf der Sensor-Seite ein/aus, **Warnbildschirm** bei zu feuchtem Raum ein/aus (eigener Schalter), Feuchte-Grenze 50–80 %, **Kühllüften** im Sommer ein/aus mit einstellbarer Raumtemperatur (siehe [Lüften](Lueften)) |
 | **Temperaturverlauf** | Regenbalken unter dem Temperaturdiagramm ein/aus (Standard: an; aus: das Diagramm wird höher) |
 | **Meine Allergene** | Auswahl der Allergene: Pollenwarnung, Pollen-Ampel und die beiden Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
-| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht** |
+| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht**, Schalter für die **Nacht-Uhr** |
 | **Biowetter** | DWD-Zone (A–K), Wetterfühligkeit: 4 wählbare Kategorien für die Biowetter-Kurzübersicht auf dem Hauptscreen |
 | **Ampel-Konfiguration** | Modus der WetterAmpel (Temperatur / Pollen (meine Allergene) / Luftqualität) und Temperaturschwellen für Grün/Gelb/Rot, mit Live-Anzeige, was die Ampel gerade zeigt |
 | **Benachrichtigung aufs Handy (ntfy)** | ein/aus, Server, Thema, optional Zugangstoken, welche Meldungen kommen (Sensor-Grenzwerte, Lüften-Warnung), Entwarnung, Testnachricht (siehe unten) |
@@ -51,6 +51,7 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 | Schalter Pollenwarnung / DWD-Warnungen | schaltet die jeweilige Warnung an oder aus |
 | Hell/Dunkel-Umschalter | wechselt zwischen hellem und dunklem Farbthema |
 | Versionsanzeige | zeigt die installierte Firmware-Version |
+| Bereich **System** (rechts neben den Einstellungen) | WLAN (Name und Stärke), IP-Adresse, Version mit Update-Stand, freier Speicher (intern und PSRAM), Laufzeit, Grund des letzten Neustarts, Speicherkarte, Sensoren und MQTT; aktualisiert sich alle 2 Sekunden |
 
 ### Standardwerte (nach Neuinstallation mit gelöschtem Flash)
 
@@ -64,6 +65,9 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 | Hinweise (Sensor-Grenzwert, Regen, Frost, UV) | alle an |
 | Benachrichtigung (ntfy) | aus (Server ntfy.sh, Meldungen: Sensor-Grenzwerte, mit Entwarnung) |
 | Lüften-Ampel / Lüften-Warnung / Feuchte-Grenze | Ampel an / Warnung aus / 65 % |
+| Kühllüften / Raum gilt als warm ab | an / 24 °C |
+| Hitze-Hinweis ab / Wetterumschwung / Gießen | 27 °C / an / aus |
+| Nacht-Uhr | aus |
 | Allergene | alle acht gewählt |
 | Ampel | Modus Temperatur, Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
@@ -72,7 +76,7 @@ Alle Einstellungen bleiben bei Firmware-Updates erhalten. Sie gehen nur verloren
 
 ### Tag- und Nachtmodus
 
-Unter **Anzeige → Display** wählst du den Nachtmodus: **Aus**, **Feste Uhrzeiten** (Von/Bis) oder **Nach Sonnenuntergang und Sonnenaufgang**. Im Sonnenmodus beginnt die Nacht eine einstellbare Zahl Minuten nach dem Sonnenuntergang (Standard 30) und endet eine einstellbare Zahl Minuten nach dem Sonnenaufgang (Standard 0, auch negative Werte sind möglich). Die Sonnenzeiten holt das Gerät mit den Wetterdaten; solange sie fehlen, gelten die festen Uhrzeiten. Unter dem Auswahlfeld steht, welche Zeiten heute gelten. Nachts wird das Display auf die Nacht-Helligkeit gedimmt und hellt nur durch die Uhrzeit wieder auf. Ein **eigener Schalter** („Nachts dunkles Design“) stellt in der Nacht zusätzlich das dunkle Design ein und danach wieder das vorherige; eine Umstellung von Hand während der Nacht bleibt bis zum nächsten Übergang erhalten.
+Unter **Anzeige → Display** wählst du den Nachtmodus: **Aus**, **Feste Uhrzeiten** (Von/Bis) oder **Nach Sonnenuntergang und Sonnenaufgang**. Im Sonnenmodus beginnt die Nacht eine einstellbare Zahl Minuten nach dem Sonnenuntergang (Standard 30) und endet eine einstellbare Zahl Minuten nach dem Sonnenaufgang (Standard 0, auch negative Werte sind möglich). Die Sonnenzeiten holt das Gerät mit den Wetterdaten; solange sie fehlen, gelten die festen Uhrzeiten. Unter dem Auswahlfeld steht, welche Zeiten heute gelten. Nachts wird das Display auf die Nacht-Helligkeit gedimmt und hellt nur durch die Uhrzeit wieder auf. Mit der **Nacht-Uhr** (eigener Schalter) zeigt das Display nachts statt des Hauptscreens nur eine große, gedimmte Uhr mit Datum, Wettersymbol und Außentemperatur; Antippen zeigt den Hauptscreen, nach 45 Sekunden ohne Berührung kehrt die Nacht-Uhr zurück, Warnbildschirme werden nicht verdeckt. Ein **eigener Schalter** („Nachts dunkles Design“) stellt in der Nacht zusätzlich das dunkle Design ein und danach wieder das vorherige; eine Umstellung von Hand während der Nacht bleibt bis zum nächsten Übergang erhalten.
 
 ### Benachrichtigung aufs Handy (ntfy)
 
@@ -126,6 +130,7 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 | Pollen warning / DWD warnings switches | turn the respective warning on or off |
 | Light/dark switch | toggles between the light and dark color theme |
 | Version label | shows the installed firmware version |
+| **System** area (right of the settings) | Wi-Fi (name and strength), IP address, version with update state, free memory (internal and PSRAM), uptime, reason for the last restart, memory card, sensors and MQTT; refreshes every 2 seconds |
 
 ### Defaults (after a fresh install that erased the flash)
 
@@ -145,7 +150,7 @@ All settings are kept across firmware updates. They are only lost when the entir
 
 ### Day and night mode
 
-Under **Anzeige → Display** you choose the night mode: **off**, **fixed times** (from/to) or **after sunset until sunrise**. In sun mode the night starts an adjustable number of minutes after sunset (default 30) and ends an adjustable number of minutes after sunrise (default 0, negative values are possible). The device gets the sun times with the weather data; while they are missing, the fixed times apply. Below the selection it shows which times apply today. At night the display is dimmed to the night brightness and only wakes up with the time of day. A **separate switch** ("dark theme at night") also switches to the dark theme at night and back to the previous one afterwards; a change by hand during the night stays until the next transition.
+Under **Anzeige → Display** you choose the night mode: **off**, **fixed times** (from/to) or **after sunset until sunrise**. In sun mode the night starts an adjustable number of minutes after sunset (default 30) and ends an adjustable number of minutes after sunrise (default 0, negative values are possible). The device gets the sun times with the weather data; while they are missing, the fixed times apply. Below the selection it shows which times apply today. At night the display is dimmed to the night brightness and only wakes up with the time of day. With the **night clock** (own switch) the display shows only a large, dimmed clock with date, weather icon and outside temperature at night instead of the main screen; tapping shows the main screen, after 45 seconds without touch the night clock returns, warning screens are not covered. A **separate switch** ("dark theme at night") also switches to the dark theme at night and back to the previous one afterwards; a change by hand during the night stays until the next transition.
 
 ### Notification to your phone (ntfy)
 
