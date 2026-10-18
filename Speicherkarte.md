@@ -32,7 +32,7 @@ Unter **`http://wettercube-fusion.local/karte`** (Link in der Web-Oberfläche) s
 - Geschrieben wird nur alle 15 Sekunden (Log) und alle 10 Minuten (Verlauf), das schont die Karte und die Anzeige.
 - Die Uhrzeit muss bekannt sein (NTP), sonst entstehen keine Verlaufsdaten.
 - Karte während des Betriebs herausziehen ist möglich, danach wird sie wieder gesucht. Zum Schutz der Daten besser vorher das Gerät ausschalten.
-- **Stand:** gebaut für das S3-Entwicklungsboard (SPI-Modus, Chip-Select über die IO-Erweiterung). Der Anschluss des P4-Boards (SDMMC) folgt mit dem Board.
+- **Stand:** gebaut für das S3-Entwicklungsboard (SPI-Modus, Chip-Select über die IO-Erweiterung). Der Anschluss des P4-Boards (SDMMC, 4 Bit) ist vorbereitet und gebaut, aber noch nicht auf dem Board getestet.
 
 ---
 
@@ -64,4 +64,4 @@ At **`http://wettercube-fusion.local/karte`** (link in the web UI) all daily fil
 - Writes happen only every 15 seconds (log) and every 10 minutes (history), which spares the card and the display.
 - The time must be known (NTP), otherwise no history is written.
 - Removing the card while running is possible, the device then looks for it again. To protect the data, switch the device off first.
-- **Status:** built for the S3 development board (SPI mode, chip select via the IO expander). The P4 board connection (SDMMC) follows with the board.
+- **Status:** built for the S3 development board (SPI mode, chip select via the IO expander). The P4 board connection (SDMMC, 4 bit) is prepared and built but not tested on the board yet.

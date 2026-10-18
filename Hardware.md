@@ -18,7 +18,7 @@ Fusion braucht **keine Verkabelung**: Display, Touch und Backlight-Steuerung sit
 | Touch | kapazitiv, 5 Punkte |
 | Weiteres | USB 2.0 OTG, SDIO-3.0-TF-Kartenslot, Mikrofone, Lautsprecher-Anschluss, RTC-Batterie, 2×12-GPIO-Leiste, RS485, CAN, I²C, UART, MIPI-CSI |
 
-Stand: Das Board ist bestellt, die Inbetriebnahme folgt. Bis dahin wird auf dem S3 entwickelt.
+Stand: Das Board ist das **Hauptboard** und kommt in einigen Tagen. Der Code ist dafür vorbereitet (Board-Schicht, Bau, Notfall-App), aber noch nicht auf dem Board gelaufen; bis dahin wird auf dem S3 entwickelt. Der S3-Stand (`0.9.9-alpha3`) bleibt danach als Sicherung mit kleinen Fehlerbehebungen.
 
 ### Entwicklungsboard: Waveshare ESP32-S3-Touch-LCD-7B
 
@@ -54,7 +54,7 @@ Fusion needs **no wiring**: display, touch and backlight control are built onto 
 | Touch | capacitive, 5 points |
 | More | USB 2.0 OTG, SDIO 3.0 TF card slot, microphones, speaker header, RTC battery, 2×12 GPIO header, RS485, CAN, I²C, UART, MIPI-CSI |
 
-Status: the board is ordered, bring-up follows. Until then development happens on the S3.
+Status: this is the **main board** and arrives in a few days. The code is prepared for it (board layer, build, recovery app) but has not run on the board yet; until then development happens on the S3. The S3 state (`0.9.9-alpha3`) then stays as a backup with small fixes.
 
 ### Development board: Waveshare ESP32-S3-Touch-LCD-7B
 

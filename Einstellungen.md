@@ -64,6 +64,7 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 | Pollen-Warnschwelle | Hoch |
 | Hinweise (Sensor-Grenzwert, Regen, Frost, UV) | alle an |
 | Benachrichtigung (ntfy) | aus (Server ntfy.sh, Meldungen: Sensor-Grenzwerte, mit Entwarnung) |
+| Home Assistant (MQTT) | aus (Themen-Präfix `wettercube-fusion`) |
 | Lüften-Ampel / Lüften-Warnung / Feuchte-Grenze | Ampel an / Warnung aus / 65 % |
 | Kühllüften / Raum gilt als warm ab | an / 24 °C |
 | Hitze-Hinweis ab / Wetterumschwung / Gießen | 27 °C / an / aus |
@@ -144,6 +145,7 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 | Brightness | 80 % |
 | Dim timeout | 3 minutes |
 | Quiet hours (no warnings on the display) | off (with "fixed times" 22:00 to 07:00) |
+| Home Assistant (MQTT) | off (topic prefix `wettercube-fusion`) |
 | Night mode | off (with "fixed times" 22:00 to 06:00, with "sun" 30 minutes after sunset until sunrise; night brightness 10 %, dark theme off) |
 | Pollen warning / DWD warnings | on |
 | Pollen threshold | high |
