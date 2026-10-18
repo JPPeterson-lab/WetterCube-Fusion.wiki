@@ -51,6 +51,8 @@ Der **DWD-Warn-Button** auf dem Hauptscreen erscheint, sobald Warnungen aktiv si
 
 ### Luftfeuchte, Luftdruck, Mondphase und UV-Index
 
+Der **Windpfeil** dreht sich weich in die neue Richtung und **pendelt** leicht hin und her, bei stärkerem Wind weiter (bei 20 km/h etwa 6 Grad, höchstens 15 Grad).
+
 Die Kachel unten links zeigt mit **Symbolen** statt Beschriftungen die **Luftfeuchte** und den **Luftdruck** (Zahl mit „hPa“ darunter) samt großem **Trendpfeil**. Die Kachel ganz rechts unten zeigt oben die **Mondphase** (Symbol, Name und beleuchteter Anteil in Prozent, zum Beispiel „Zunehmende Sichel, 37 % beleuchtet“; die Phase rechnet das Gerät aus dem Datum, acht Phasen von Neumond bis Abnehmende Sichel) und darunter den **aktuellen UV-Index** der laufenden Stunde, farbig nach Stufe (grün bis 2, gelb 3 bis 5, orange 6 und 7, rot ab 8), mit der Stufe und dem Tageshöchstwert, zum Beispiel „mäßig, max. 6“. Der Wert in der Zeile mit AQI und Feinstaub ist dagegen das Maximum der nächsten drei Stunden.
 
 ### Hinweis-Kachel (Sensor-Alarm, Regen, Frost, UV, Hitze, Luftdruck, Gießen)
@@ -159,6 +161,8 @@ Light and dark design (switch in the menu screen). The pictures are taken with `
 The **DWD warning button** on the main screen appears as soon as warnings are active. Tapping it opens the warning map and acknowledges the warning (which also stops the blinking of the WetterAmpel).
 
 ### Humidity, air pressure, moon phase and UV index
+
+The **wind arrow** turns smoothly to the new direction and **sways** gently back and forth, further in stronger wind (about 6 degrees at 20 km/h, at most 15 degrees).
 
 The tile at the bottom left shows **humidity** and **air pressure** with **icons** instead of captions (the number with "hPa" below it) plus a large **trend arrow**. The tile at the bottom right shows the **moon phase** at the top (icon, name and illuminated share in percent, for example "Zunehmende Sichel, 37 % beleuchtet"; the device calculates the phase from the date, eight phases from new moon to waning crescent) and below it the **current UV index** of the running hour, colored by level (green up to 2, yellow 3 to 5, orange 6 and 7, red from 8), with the level and the daily maximum, for example "mäßig, max. 6". The value in the line with AQI and particulates is the maximum of the next three hours instead.
 
