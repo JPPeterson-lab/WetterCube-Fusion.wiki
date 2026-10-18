@@ -75,6 +75,8 @@ Zusätzlich zeigt der **Luftdruck** auf dem Hauptscreen einen **Trendpfeil** (na
 
 ### Wettersymbole
 
+**Animiert (nur ESP32-P4):** Das große Wettersymbol auf dem Hauptscreen und das Symbol der Nacht-Uhr bewegen sich: Sonnenstrahlen drehen sich, Wolken schweben, Regen und Schnee fallen, Blitze zucken. Die Bilder sind vorgerendert (12 pro Sekunde) und liegen in der Firmware, das Gerät entpackt sie live. Unter Anzeige lässt sich das ausschalten oder auf die vier Stundensymbole ausweiten. Auf dem ESP32-S3 sind die Symbole statisch.
+
 Die Symbole ([Meteocons](https://github.com/basmilius/weather-icons) von Bas Milius, MIT) unterscheiden **Tag und Nacht** (Sonne oder Mond hinter der Wolke) und die **Stärke** von Regen, Schnee und Gewitter: je stärker, desto dunkler und dicker die Wolke. Das gilt auch für die **Stundenvorschau**, deren Symbole je Stunde nach Tag oder Nacht gewählt werden. Zuordnung der Wettercodes (WMO) von Open-Meteo:
 
 | Wetter | WMO-Code | Tag | Nacht |
@@ -185,6 +187,8 @@ In addition the **air pressure** on the main screen shows a **trend arrow** (up 
 **Operation:** A new hint makes the tile **blink**. Tapping **acknowledges** it, after which the tile stays lit as long as the hint applies. If several hints are active, the unacknowledged ones are shown one after another (rain, frost, UV). After that the most important one stays visible (rain before frost before UV), and another tap switches to the next active hint. An acknowledged hint only blinks again after its condition has been gone for at least 20 minutes. Each hint can be switched off individually in the web interface. There is no full-screen rain warning (any more).
 
 ### Weather icons
+
+**Animated (ESP32-P4 only):** the large weather icon on the main screen and the icon of the night clock move: sun rays turn, clouds drift, rain and snow fall, lightning flashes. The images are pre-rendered (12 per second) and stored in the firmware, the device unpacks them live. Under display you can switch it off or extend it to the four hourly icons. On the ESP32-S3 the icons are static.
 
 The icons ([Meteocons](https://github.com/basmilius/weather-icons) by Bas Milius, MIT) distinguish **day and night** (sun or moon behind the cloud) and the **intensity** of rain, snow and thunderstorms: the heavier, the darker and thicker the cloud. This applies to the **hourly forecast** too, whose icons are chosen per hour for day or night. Mapping of the weather codes (WMO) from Open-Meteo:
 
