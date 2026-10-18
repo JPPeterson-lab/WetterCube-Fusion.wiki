@@ -32,7 +32,7 @@ Die Einstellungen im Einzelnen:
 | **Lüften und Raumklima** | Lüften-Ampel auf der Sensor-Seite ein/aus, **Warnbildschirm** bei zu feuchtem Raum ein/aus (eigener Schalter), Feuchte-Grenze 50–80 %, **Kühllüften** im Sommer ein/aus mit einstellbarer Raumtemperatur (siehe [Lüften](Lueften)) |
 | **Temperaturverlauf** | Regenbalken unter dem Temperaturdiagramm ein/aus (Standard: an; aus: das Diagramm wird höher) |
 | **Meine Allergene** | Auswahl der Allergene: Pollenwarnung, Pollen-Ampel und die beiden Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
-| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht**, Schalter für die **Nacht-Uhr** |
+| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht**, Schalter für die **Nacht-Uhr**; **Ruhezeit** ohne Warnungen auf dem Display (aus, feste Uhrzeiten oder wie der Nachtmodus) |
 | **Biowetter** | DWD-Zone (A–K), Wetterfühligkeit: 4 wählbare Kategorien für die Biowetter-Kurzübersicht auf dem Hauptscreen |
 | **Ampel-Konfiguration** | Modus der WetterAmpel (Temperatur / Pollen (meine Allergene) / Luftqualität) und Temperaturschwellen für Grün/Gelb/Rot, mit Live-Anzeige, was die Ampel gerade zeigt |
 | **Benachrichtigung aufs Handy (ntfy)** | ein/aus, Server, Thema, optional Zugangstoken, welche Meldungen kommen (Sensor-Grenzwerte, Lüften-Warnung), Entwarnung, Testnachricht (siehe unten) |
@@ -68,11 +68,16 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 | Kühllüften / Raum gilt als warm ab | an / 24 °C |
 | Hitze-Hinweis ab / Wetterumschwung / Gießen | 27 °C / an / aus |
 | Nacht-Uhr | aus |
+| Ruhezeit (keine Warnungen auf dem Display) | aus (bei „Feste Uhrzeiten“ 22:00 bis 07:00) |
 | Allergene | alle acht gewählt |
 | Ampel | Modus Temperatur, Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
 
 Alle Einstellungen bleiben bei Firmware-Updates erhalten. Sie gehen nur verloren, wenn der gesamte Flash gelöscht wird (z. B. Web-Installer oder „Erase All Flash“). Tipp: Vorher **Einstellungen herunterladen**, danach mit **Wiederherstellen** wieder einspielen (nur das WLAN muss neu eingerichtet werden).
+
+### Ruhezeit
+
+Unter **Anzeige → Display** legst du eine **Ruhezeit** fest, in der das Display keine Warnungen zeigt, damit nachts nichts blinkt oder aufleuchtet: **Aus**, **Feste Uhrzeiten** (Von/Bis, auch über Mitternacht) oder **Wie der Nachtmodus** (gleicher Zeitraum wie die Nacht, gilt nur bei eingeschaltetem Nachtmodus). In der Ruhezeit erscheinen weder die Warnbildschirme (Pollen, Lüften) noch die Hinweis-Kachel oder der Button „DWD Warnung“, und nichts blinkt. Bei Beginn schließt sich ein offener Warnbildschirm. Gilt eine Warnung nach der Ruhezeit noch, wird sie wie gewohnt gezeigt. **Handy-Meldungen (ntfy) laufen weiter**; ihren Ton stellst du am Handy ein. Unter dem Auswahlfeld steht, welche Zeiten gelten und ob gerade Ruhezeit ist.
 
 ### Tag- und Nachtmodus
 
@@ -138,6 +143,7 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 |---|---|
 | Brightness | 80 % |
 | Dim timeout | 3 minutes |
+| Quiet hours (no warnings on the display) | off (with "fixed times" 22:00 to 07:00) |
 | Night mode | off (with "fixed times" 22:00 to 06:00, with "sun" 30 minutes after sunset until sunrise; night brightness 10 %, dark theme off) |
 | Pollen warning / DWD warnings | on |
 | Pollen threshold | high |
@@ -147,6 +153,10 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 | Biowetter zone | A |
 
 All settings are kept across firmware updates. They are only lost when the entire flash is erased (e.g. web installer or "Erase All Flash"). Tip: first use **Einstellungen herunterladen**; afterwards **Wiederherstellen** brings them back (only the Wi-Fi has to be set up again).
+
+### Quiet hours
+
+Under **Anzeige → Display** you set **quiet hours** during which the display shows no warnings, so nothing blinks or lights up at night: **off**, **fixed times** (from/to, also across midnight) or **same as night mode** (same period as the night, only applies while night mode is on). During quiet hours neither the warning screens (pollen, ventilation) nor the hint tile or the "DWD Warnung" button appear, and nothing blinks. An open warning screen closes when quiet hours begin. If a warning still applies after the quiet hours, it is shown as usual. **Phone notifications (ntfy) keep working**; set their sound on the phone. Below the selection it shows which times apply and whether it is quiet time right now.
 
 ### Day and night mode
 

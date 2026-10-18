@@ -32,7 +32,7 @@ Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mi
 
 | # | Screen | Inhalt |
 |---|---|---|
-| 1 | **Hauptscreen** | Uhrzeit, Datum, aktuelles Wetter, 4-Stunden-Vorhersage, Wind, Luftdruck, Luftfeuchte, Top-Pollen, Biowetter-Kurzübersicht, Sonnenauf-/-untergang, AQI, UV-Index, Tages-Min/Max; Hinweis-Kachel unter der Uhr, Update-Symbol oben links, DWD-Warn-Button |
+| 1 | **Hauptscreen** | Uhrzeit, Datum, aktuelles Wetter, 4-Stunden-Vorhersage, Wind, Luftdruck, Luftfeuchte, Top-Pollen, Biowetter-Kurzübersicht, Sonnenauf-/-untergang, AQI, UV-Index, Tages-Min/Max; **Mondphase** und aktueller **UV-Index**, Hinweis-Kachel unter der Uhr, Update-Symbol oben links, DWD-Warn-Button |
 | 2 | **Temperaturverlauf** | Temperatur der nächsten 24 Stunden als Liniendiagramm (Min/Max, Beschriftung alle 4 Stunden), darunter Regenbalken je Stunde mit Summe („Regen: bis 1.2 mm/h, zusammen 3.4 mm“ oder „keiner erwartet“); Regenbalken in der WebUI abschaltbar, dann wird das Diagramm höher |
 | 3 | **Biowetter** | DWD-Biowetter: 7 Kategorien mit Icon, Heute und Morgen je Vormittag/Nachmittag, Werte als farbige Chips (kein Einfluss grau, positiv grün, geringe Belastung gelb, hohe Belastung rot) |
 | 4 | **Allergene** | Pollenbelastung der 8 Allergene (Hasel, Erle, Esche, Birke, Gräser, Roggen, Beifuß, Ambrosia) mit Typ-Icon (Baum, Gras, Kraut) für die nächsten 3 Stunden und für 3 Tage; Werte als Chips: keine grau, gering grün, mittel gelb, hoch orange, stark rot |
@@ -49,6 +49,10 @@ Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mi
 
 Der **DWD-Warn-Button** auf dem Hauptscreen erscheint, sobald Warnungen aktiv sind. Antippen öffnet die Warnkarte und bestätigt die Warnung (das beendet auch das Blinken der WetterAmpel).
 
+### Luftfeuchte, Luftdruck, Mondphase und UV-Index
+
+Die Kachel unten links zeigt mit **Symbolen** statt Beschriftungen die **Luftfeuchte** und den **Luftdruck** (Zahl mit „hPa“ darunter) samt großem **Trendpfeil**. Die Kachel ganz rechts unten zeigt oben die **Mondphase** (Symbol, Name und beleuchteter Anteil in Prozent, zum Beispiel „Zunehmende Sichel, 37 % beleuchtet“; die Phase rechnet das Gerät aus dem Datum, acht Phasen von Neumond bis Abnehmende Sichel) und darunter den **aktuellen UV-Index** der laufenden Stunde, farbig nach Stufe (grün bis 2, gelb 3 bis 5, orange 6 und 7, rot ab 8), mit der Stufe und dem Tageshöchstwert, zum Beispiel „mäßig, max. 6“. Der Wert in der Zeile mit AQI und Feinstaub ist dagegen das Maximum der nächsten drei Stunden.
+
 ### Hinweis-Kachel (Sensor-Alarm, Regen, Frost, UV, Hitze, Luftdruck, Gießen)
 
 Unter der Uhr auf dem Hauptscreen sitzt eine farbige Kachel (so breit wie die Uhr) mit den aktiven Hinweisen. Lange Texte brechen in eine zweite Zeile um:
@@ -63,7 +67,7 @@ Unter der Uhr auf dem Hauptscreen sitzt eine farbige Kachel (so breit wie die Uh
 | Luftdruck | „Luftdruck fällt schnell“ und „-4.5 hPa in 3 Stunden“ | der Luftdruck ist in den letzten 3 Stunden um 4 hPa oder mehr gefallen (Wetterumschwung) |
 | Gießen | „Garten: Gießen lohnt sich“ und „nur 1 mm Regen in 3 Tagen“ | April bis September, unter 3 mm Regen in den letzten 3 Tagen, weniger als 2 mm heute und morgen, mindestens 18 °C; standardmäßig **aus** |
 
-Zusätzlich zeigt der **Luftdruck** auf dem Hauptscreen einen kleinen **Trendpfeil** (nach oben grün = steigt, nach rechts grau = gleichbleibend, nach unten gelb oder rot = fällt bzw. fällt schnell), Schwellen 1,5 hPa und 4 hPa in 3 Stunden. Alle Hinweise lassen sich einzeln unter Anzeige → „Hinweise auf dem Hauptscreen“ ein- und ausschalten.
+Zusätzlich zeigt der **Luftdruck** auf dem Hauptscreen einen **Trendpfeil** (nach oben grün = steigt, nach rechts grau = gleichbleibend, nach unten gelb oder rot = fällt bzw. fällt schnell), Schwellen 1,5 hPa und 4 hPa in 3 Stunden. Alle Hinweise lassen sich einzeln unter Anzeige → „Hinweise auf dem Hauptscreen“ ein- und ausschalten.
 
 **Bedienung:** Ein neuer Hinweis lässt die Kachel **blinken**. Antippen **bestätigt** ihn, danach leuchtet die Kachel dauerhaft, solange der Hinweis gilt. Sind mehrere Hinweise aktiv, werden die unbestätigten nacheinander gezeigt (Sensor-Alarm, Regen, Frost, UV, Hitze, Luftdruck, Gießen). Danach bleibt der wichtigste sichtbar (Regen vor Frost vor UV), ein weiteres Antippen wechselt zum nächsten aktiven Hinweis. Ein bestätigter Hinweis blinkt erst wieder, wenn seine Bedingung mindestens 20 Minuten lang weg war. Jeder Hinweis lässt sich in der Web-Oberfläche einzeln abschalten. Eine Vollbild-Regenwarnung gibt es nicht (mehr).
 
@@ -154,6 +158,10 @@ Light and dark design (switch in the menu screen). The pictures are taken with `
 
 The **DWD warning button** on the main screen appears as soon as warnings are active. Tapping it opens the warning map and acknowledges the warning (which also stops the blinking of the WetterAmpel).
 
+### Humidity, air pressure, moon phase and UV index
+
+The tile at the bottom left shows **humidity** and **air pressure** with **icons** instead of captions (the number with "hPa" below it) plus a large **trend arrow**. The tile at the bottom right shows the **moon phase** at the top (icon, name and illuminated share in percent, for example "Zunehmende Sichel, 37 % beleuchtet"; the device calculates the phase from the date, eight phases from new moon to waning crescent) and below it the **current UV index** of the running hour, colored by level (green up to 2, yellow 3 to 5, orange 6 and 7, red from 8), with the level and the daily maximum, for example "mäßig, max. 6". The value in the line with AQI and particulates is the maximum of the next three hours instead.
+
 ### Hint tile (sensor alarm, rain, frost, UV, heat, pressure, watering)
 
 A colored tile below the clock on the main screen (as wide as the clock) shows the active hints. Long texts wrap onto a second line:
@@ -168,7 +176,7 @@ A colored tile below the clock on the main screen (as wide as the clock) shows t
 | Pressure | "Luftdruck fällt schnell" and "-4.5 hPa in 3 Stunden" | air pressure fell by 4 hPa or more in the last 3 hours (weather change) |
 | Watering | "Garten: Gießen lohnt sich" and "nur 1 mm Regen in 3 Tagen" | April to September, under 3 mm rain in the last 3 days, less than 2 mm today and tomorrow, at least 18 °C; **off** by default |
 
-In addition the **air pressure** on the main screen shows a small **trend arrow** (up green = rising, right gray = steady, down yellow or red = falling or falling fast), thresholds 1.5 hPa and 4 hPa in 3 hours. All hints can be switched on and off individually under Anzeige → "Hinweise auf dem Hauptscreen".
+In addition the **air pressure** on the main screen shows a **trend arrow** (up green = rising, right gray = steady, down yellow or red = falling or falling fast), thresholds 1.5 hPa and 4 hPa in 3 hours. All hints can be switched on and off individually under Anzeige → "Hinweise auf dem Hauptscreen".
 
 **Operation:** A new hint makes the tile **blink**. Tapping **acknowledges** it, after which the tile stays lit as long as the hint applies. If several hints are active, the unacknowledged ones are shown one after another (rain, frost, UV). After that the most important one stays visible (rain before frost before UV), and another tap switches to the next active hint. An acknowledged hint only blinks again after its condition has been gone for at least 20 minutes. Each hint can be switched off individually in the web interface. There is no full-screen rain warning (any more).
 

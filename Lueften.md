@@ -16,14 +16,14 @@ Jeder Raum braucht einen **Temperatursensor (°C) und einen Feuchtesensor (%) mi
 
 | Anzeige | Bedeutung |
 |---|---|
-| 🟢 **Jetzt lüften** | Mindestens ein Raum ist feucht, draußen ist die Luft **absolut trockener** (mindestens 1 g Wasser pro m³ weniger), die Luftqualität ist nicht schlecht und die Pollenbelastung nicht hoch |
+| 🟢 **Jetzt lüften** | Mindestens ein Raum ist feucht, die **Außenluft** würde die Raumfeuchte **um mindestens 5 Prozentpunkte senken** (gerechnet wird mit dem Wassergehalt der Außenluft, aufgeheizt auf Raumtemperatur), die Luftqualität ist nicht schlecht und die Pollenbelastung nicht hoch. Bei **Regen** steht „Lüften: Fenster kippen“ |
 | 🟡 **Lüften bringt jetzt wenig** | Raum feucht, aber draußen ist es nicht trockener (Regen, Nebel, warme feuchte Luft) |
 | 🟡 **Fenster besser geschlossen** | Raumluft ist in Ordnung, draußen aber ungeeignet (Luftqualität schlecht, Pollenbelastung hoch) |
 | 🔴 **Lüften nötig, aber draußen ungünstig** | Raum zu feucht, aber draußen ist Lüften gerade ungünstig |
 | 🟢 **Raumluft in Ordnung** | Kein Raum ist feucht; der Streifen nennt die höchste Feuchte |
 | ⚪ **Lüften: keine Raumdaten** | Kein Raum hat Temperatur- und Feuchtesensor mit gleichem Raumnamen |
 
-**Was der Streifen zeigt:** Hinter der Überschrift steht der **feuchteste Raum mit seiner Luftfeuchte** (zum Beispiel „Küche 61 % feucht“) und der **Wassergehalt der Luft** draußen und drinnen in **g/m3** (Gramm Wasser pro Kubikmeter Luft), zum Beispiel „draußen 8.1, drinnen 10.6 g/m3“. Ist die Luft draußen absolut trockener, bringt Lüften Feuchte aus dem Raum, auch wenn die relative Feuchte draußen hoch aussieht (kalte Luft kann wenig Wasser halten).
+**Was der Streifen zeigt:** Hinter der Überschrift steht der **feuchteste Raum mit seiner Luftfeuchte** (zum Beispiel „Küche 61 % feucht“) und der **Wassergehalt der Luft** draußen und drinnen in **g/m3** (Gramm Wasser pro Kubikmeter Luft), zum Beispiel „draußen 8.1, drinnen 10.6 g/m3“. Hinter der Raumfeuchte steht, auf wie viel Prozent sie nach dem Lüften etwa sinkt („danach ca. 55 %“). Ist die Luft draußen absolut trockener, bringt Lüften Feuchte aus dem Raum, auch bei Regen und obwohl die relative Feuchte draußen hoch aussieht (kalte Luft kann wenig Wasser halten). Bei Regen rät der Streifen, das Fenster nur zu kippen.
 
 Rechnerisch: Aus Temperatur und relativer Feuchte wird die **absolute Feuchte** (Gramm Wasser pro m³) und der **Taupunkt** berechnet (Magnus-Formel). Ein Raum zählt als „erhöht“ ab **Grenze − 5 %**, als „hoch“ ab der **Feuchte-Grenze** (Standard 65 %, einstellbar 50 bis 80 %) und als **Schimmelgefahr** ab **Grenze + 10 Punkten**. Draußen sperrt eine **schlechte Luftqualität** (europäischer AQI über 60) und eine **hohe Pollenbelastung** (nach deiner Pollenwarnung und deinen Allergenen) das Lüften.
 
@@ -51,14 +51,14 @@ Each room needs a **temperature sensor (°C) and a humidity sensor (%) with the 
 
 | Display | Meaning |
 |---|---|
-| 🟢 **Jetzt lüften** (air now) | At least one room is humid, outside the air is **absolutely drier** (at least 1 g of water per m³ less), air quality is not bad and pollen load not high |
+| 🟢 **Jetzt lüften** (air now) | At least one room is humid, the **outside air** would **lower the room humidity by at least 5 percentage points** (calculated from the water content of the outside air, warmed to room temperature), air quality is not bad and pollen load not high. In **rain** it says "Lüften: Fenster kippen" (air: tilt the window) |
 | 🟡 **Lüften bringt jetzt wenig** (airing helps little) | Room humid, but outside is not drier (rain, fog, warm humid air) |
 | 🟡 **Fenster besser geschlossen** (better keep windows closed) | Room air is fine, but outside is unsuitable (bad air quality, high pollen load) |
 | 🔴 **Lüften nötig, aber draußen ungünstig** (airing needed, but outside unfavorable) | Room too humid, but outside is currently unfavorable for airing |
 | 🟢 **Raumluft in Ordnung** (room air fine) | No room is humid; the strip shows the highest humidity |
 | ⚪ **Lüften: keine Raumdaten** (no room data) | No room has temperature and humidity sensor with the same room name |
 
-**What the strip shows:** after the heading it shows the **most humid room with its relative humidity** (for example "Küche 61 % feucht") and the **water content of the air** outside and inside in **g/m3** (grams of water per cubic meter of air), for example "draußen 8.1, drinnen 10.6 g/m3". If the air outside is absolutely drier, airing removes moisture from the room even when the relative humidity outside looks high (cold air holds little water).
+**What the strip shows:** after the heading it shows the **most humid room with its relative humidity** (for example "Küche 61 % feucht") and the **water content of the air** outside and inside in **g/m3** (grams of water per cubic meter of air), for example "draußen 8.1, drinnen 10.6 g/m3". Behind the room humidity it shows to roughly what percentage it falls after airing ("danach ca. 55 %"). If the air outside is absolutely drier, airing removes moisture from the room even in rain and even when the relative humidity outside looks high (cold air holds little water). In rain the strip advises tilting the window only.
 
 How it is calculated: the **absolute humidity** (grams of water per m³) and the **dew point** are computed from temperature and relative humidity (Magnus formula). A room counts as "raised" from **limit − 5 %**, as "high" from the **humidity limit** (default 65 %, adjustable 50 to 80 %) and as **mold risk** from **limit + 10 points**. Outside, **bad air quality** (European AQI above 60) and **high pollen load** (according to your pollen warning and allergens) block airing.
 
