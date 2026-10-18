@@ -6,7 +6,7 @@
 
 ## Deutsch
 
-**WetterCube Next** sind kleine Zusatzdisplays für die Fusion: ein ESP32 **CYD** („Cheap Yellow Display“, 2,8", 320×240, ESP32-2432S028) zeigt Daten der Fusion an, etwa im Büro Temperatur und Biowetter, im Schlafzimmer Allergene und Vorhersage. Das Next gehört zum Fusion-Projekt, braucht aber eine laufende Fusion im selben Netz. Status: in Entwicklung (Version 0.1.0-alpha1). Anleitung, Web-Installer und Firmware: **[WetterCube-Next auf GitHub](https://github.com/JPPeterson-lab/WetterCube-Next)** ([Wiki](https://github.com/JPPeterson-lab/WetterCube-Next/wiki)).
+**WetterCube Next** ist ein zusätzliches Modul zur Fusion, das den Fusion ergänzt und synchron mit ihm entwickelt wird: ein kleines Zusatzdisplay, ein ESP32 **CYD** („Cheap Yellow Display“, 2,8", 320×240, ESP32-2432S028) zeigt Daten der Fusion an, etwa im Büro Temperatur und Biowetter, im Schlafzimmer Allergene und Vorhersage. Das Next gehört zum Fusion-Projekt, braucht aber eine laufende Fusion im selben Netz. Status: in Entwicklung (Version 0.1.0-alpha1). Anleitung, Web-Installer und Firmware: **[WetterCube-Next auf GitHub](https://github.com/JPPeterson-lab/WetterCube-Next)** ([Wiki](https://github.com/JPPeterson-lab/WetterCube-Next/wiki)).
 
 ### So arbeiten Fusion und Next zusammen
 
