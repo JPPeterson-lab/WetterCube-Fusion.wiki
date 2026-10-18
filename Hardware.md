@@ -6,6 +6,8 @@
 
 ## Deutsch
 
+**Hinweis:** WetterCube ist ein Softwareprojekt. Das Board kaufst du selbst, ein Gehäuse gestaltest oder druckst du nach deinem Geschmack; ich versuche, passende Gehäuse anzubieten.
+
 Fusion braucht **keine Verkabelung**: Display, Touch und Backlight-Steuerung sitzen fest auf dem Board.
 
 ### Zielboard: Waveshare ESP32-P4-WIFI6-Touch-LCD-7B
@@ -41,6 +43,8 @@ Per **USB-C**. Wegen Display, Backlight und den Stromspitzen beim WLAN-Senden em
 ---
 
 ## English
+
+**Note:** WetterCube is a software project. You buy the board yourself and design or print a case to your own taste; I try to offer matching cases.
 
 Fusion needs **no wiring**: display, touch and backlight control are built onto the board.
 
