@@ -22,6 +22,7 @@ WetterCube Fusion ist die nächste Stufe der WetterCube-Familie: ein großes **7
 | [Einstellungen](Einstellungen) | Web-Oberfläche, Menü am Display, Standardwerte |
 | [Screens und Funktionen](Screens-und-Funktionen) | alle Bildschirme (inkl. Allergene), Hinweis-Kachel, Datenquellen |
 | [Sensoren](Sensoren) | interner Umweltsensor, ESPHome/MQTT, Korrektur |
+| [Home Assistant und Schalter](Home-Assistant) | Werte in Home Assistant, Schalter-Kacheln, `/api/status` |
 | [Lüften und Raumklima](Lueften) | Lüften-Ampel, Taupunkt, Warnung bei zu feuchten Räumen |
 | [Speicherkarte](Speicherkarte) | Verlauf der Sensoren und Dauer-Log auf microSD |
 | [Wiederherstellung](Wiederherstellung) | Notfall-App: Firmware erneuern, Werksreset, Rollback nach fehlgeschlagenem Update |
@@ -47,6 +48,7 @@ WetterCube Fusion is the next step of the WetterCube family: a large **7-inch we
 | [Settings](Einstellungen) | web interface, on-device menu, defaults |
 | [Screens and features](Screens-und-Funktionen) | all screens (incl. allergens), hint tile, data sources |
 | [Sensors](Sensoren) | internal environment sensor, ESPHome/MQTT, correction |
+| [Home Assistant and switches](Home-Assistant) | values in Home Assistant, switch tiles, `/api/status` |
 | [Airing and room climate](Lueften) | airing traffic light, dew point, warning for rooms that are too humid |
 | [Memory card](Speicherkarte) | sensor history and permanent log on microSD |
 | [Recovery](Wiederherstellung) | recovery app: renew firmware, factory reset, rollback after a failed update |

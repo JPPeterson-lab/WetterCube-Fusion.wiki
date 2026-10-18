@@ -68,6 +68,10 @@ Die Seite „Sensoren“ (nach der Luftqualität) zeigt je Kachel entweder einen
 
 Der Wind (Open-Meteo) steht nicht auf dieser Seite, sondern im **Wind-Container des Hauptscreens**: Ein **Pfeil dreht sich weich zur Windrichtung** (er zeigt, wohin der Wind weht), daneben stehen Richtung und Geschwindigkeit.
 
+### Schalter-Kacheln
+
+Hinter den Sensor-Kacheln erscheinen auf derselben Seite **Schalter-Kacheln**, mit denen du Geräte im Smart Home schaltest (Licht, Steckdose). Einrichtung und Beispiele: [Home Assistant und Schalter](Home-Assistant).
+
 ### Auf dem Display
 
 Die Bildschirme dafür entstehen später in PicoPixel. Passende Icons (Thermometer, Luftfeuchte, Wind, Pollen, Luftdruck, UV und weitere aus den Meteocons, MIT) liegen als PNG im Repository unter `assets/icons/meteocons/`. Die Firmware liefert die sichtbaren Sensoren in der eingestellten Reihenfolge (Raum, Name, Wert, Einheit, online/offline) über `sensorenAnzeige()`.
@@ -129,6 +133,10 @@ In the column **Warnen unter / über** (warn below / above) you can enter a lowe
 The "Sensoren" page (after air quality) shows per tile either a single sensor with **icon, name, room, value and status dot** or, if you combined sensors in the web UI, a **tile name with one row per value** (icon, name, value). The status dot is green when all values of the tile are current, red when at least one is offline or stale, gray while nothing has been received yet. Up to 16 sensors fit; from nine tiles they become compact, tiles with several values may be taller. The web UI lets you pick the **icon** per sensor (thermometer, humidity, pressure, wind, pollen, UV, raindrop, …), otherwise the firmware picks it by unit.
 
 The wind (Open-Meteo) is not on this page but in the **wind container of the main screen**: an **arrow turns smoothly to the wind direction** (it points where the wind blows), with direction and speed next to it.
+
+### Switch tiles
+
+After the sensor tiles, the same page shows **switch tiles** with which you switch devices in your smart home (light, socket). Setup and examples: [Home Assistant and switches](Home-Assistant).
 
 ### On the display
 

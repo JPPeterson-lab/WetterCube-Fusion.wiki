@@ -17,7 +17,7 @@ Die Seite ist in **Reiter** sortiert. Der zuletzt geöffnete Reiter wird gemerkt
 | **Anzeige** | Display (Helligkeit, Dimmen, Nachtmodus), Hinweise auf dem Hauptscreen, Temperaturverlauf |
 | **Wetter & Daten** | Standort & Region, Meine Allergene, Warnungen, Biowetter |
 | **Sensoren** | Sensoren einrichten (Status), Speicherkarte |
-| **Smart Home** | Ampel-Konfiguration |
+| **Smart Home** | Ampel-Konfiguration, Home Assistant (MQTT), ntfy |
 | **System** | WLAN ändern, Firmware-Update, Einstellungen sichern und wiederherstellen, Log |
 
 Die Reiter *Anzeige* und *Wetter & Daten* teilen sich einen Knopf **„Einstellungen speichern“**, der am unteren Rand sichtbar bleibt; „Ungespeicherte Änderungen“ weist auf noch nicht gespeicherte Eingaben hin. Die Ampel hat ihren eigenen Speichern-Knopf.
@@ -103,7 +103,7 @@ The page is sorted into **tabs**. The last opened tab is remembered, and a tab c
 | **Anzeige** (display) | display (brightness, dimming, night mode), hints on the main screen, temperature curve |
 | **Wetter & Daten** (weather & data) | location & region, my allergens, warnings, Biowetter |
 | **Sensoren** (sensors) | set up sensors (status), memory card |
-| **Smart Home** | traffic light configuration |
+| **Smart Home** | traffic light configuration, Home Assistant (MQTT), ntfy |
 | **System** | change WiFi, firmware update, backup and restore, log |
 
 The tabs *Anzeige* and *Wetter & Daten* share one **"Einstellungen speichern"** (save settings) button that stays visible at the bottom; "Ungespeicherte Änderungen" (unsaved changes) points out inputs that are not saved yet. The traffic light has its own save button.

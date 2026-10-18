@@ -7,6 +7,7 @@
 * [Einstellungen](Einstellungen)
 * [Screens und Funktionen](Screens-und-Funktionen)
 * [Sensoren](Sensoren)
+* [Home Assistant und Schalter](Home-Assistant)
 * [Lüften und Raumklima](Lueften)
 * [Speicherkarte](Speicherkarte)
 * [Wiederherstellung](Wiederherstellung)
