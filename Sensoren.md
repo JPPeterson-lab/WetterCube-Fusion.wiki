@@ -66,6 +66,8 @@ Pro Sensor lässt sich in der Spalte **Warnen unter / über** eine untere und/od
 
 Die Seite „Sensoren“ (nach der Luftqualität) zeigt je Kachel entweder einen einzelnen Sensor mit **Icon, Name, Raum, Wert und Statuspunkt** oder, wenn du Sensoren in der WebUI zusammengefasst hast, einen **Kachel-Namen mit einer Zeile je Wert** (Icon, Name, Wert). Der Statuspunkt ist grün, wenn alle Werte der Kachel aktuell sind, rot, wenn mindestens einer offline oder veraltet ist, grau, solange noch nichts empfangen wurde. Bis zu 16 Sensoren passen; ab neun Kacheln werden sie kompakt, Kacheln mit mehreren Werten dürfen höher sein. In der WebUI lässt sich pro Sensor das **Icon** wählen (Thermometer, Luftfeuchte, Luftdruck, Wind, Pollen, UV, Regentropfen, …), sonst wählt die Firmware es nach der Einheit.
 
+**Viele Sensoren: mehrere Seiten.** Passen nicht alle Kacheln (Sensoren und Schalter) auf eine Seite, teilt sich die Sensor-Seite in **Seiten**. Wie viele Kacheln auf eine Seite kommen, stellst du in der Weboberfläche unter **Anzeige → „Sensor-Seite: Kacheln pro Seite“** ein: **12** (kompakt, Standard) oder **8** (größer und besser lesbar). Unten zwischen Home- und Weiter-Taste steht dann **„< 1 / 2 >“**: antippen blättert (nach der letzten Seite wieder zur ersten), ebenso **Wischen nach links oder rechts** auf den Kacheln. Hat ein Sensor auf einer anderen Seite einen Alarm, erscheint ein **roter Punkt** neben der Seitenanzeige. Die Reihenfolge der Kacheln bestimmst du wie bisher in der Weboberfläche, die Schalter-Kacheln stehen hinter den Sensoren.
+
 Der Wind (Open-Meteo) steht nicht auf dieser Seite, sondern im **Wind-Container des Hauptscreens**: Ein **Pfeil dreht sich weich zur Windrichtung** (er zeigt, wohin der Wind weht), daneben stehen Richtung und Geschwindigkeit.
 
 ### Schalter-Kacheln
@@ -131,6 +133,8 @@ In the column **Warnen unter / über** (warn below / above) you can enter a lowe
 ### Sensor page
 
 The "Sensoren" page (after air quality) shows per tile either a single sensor with **icon, name, room, value and status dot** or, if you combined sensors in the web UI, a **tile name with one row per value** (icon, name, value). The status dot is green when all values of the tile are current, red when at least one is offline or stale, gray while nothing has been received yet. Up to 16 sensors fit; from nine tiles they become compact, tiles with several values may be taller. The web UI lets you pick the **icon** per sensor (thermometer, humidity, pressure, wind, pollen, UV, raindrop, …), otherwise the firmware picks it by unit.
+
+**Many sensors: several pages.** If not all tiles (sensors and switches) fit on one page, the sensor page splits into **pages**. How many tiles go on one page, you set in the web interface under **Anzeige → "Sensor-Seite: Kacheln pro Seite"**: **12** (compact, default) or **8** (larger and easier to read). At the bottom between the home and next buttons you then see **"< 1 / 2 >"**: tapping turns the page (after the last page back to the first), and so does **swiping left or right** on the tiles. If a sensor on another page has an alarm, a **red dot** appears next to the page indicator. You set the order of the tiles in the web interface as before, the switch tiles come after the sensors.
 
 The wind (Open-Meteo) is not on this page but in the **wind container of the main screen**: an **arrow turns smoothly to the wind direction** (it points where the wind blows), with direction and speed next to it.
 

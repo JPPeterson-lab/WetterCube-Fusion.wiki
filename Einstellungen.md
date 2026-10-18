@@ -32,7 +32,7 @@ Die Einstellungen im Einzelnen:
 | **Lüften und Raumklima** | Lüften-Ampel auf der Sensor-Seite ein/aus, **Warnbildschirm** bei zu feuchtem Raum ein/aus (eigener Schalter), Feuchte-Grenze 50–80 %, **Kühllüften** im Sommer ein/aus mit einstellbarer Raumtemperatur (siehe [Lüften](Lueften)) |
 | **Temperaturverlauf** | Regenbalken unter dem Temperaturdiagramm ein/aus (Standard: an; aus: das Diagramm wird höher) |
 | **Meine Allergene** | Auswahl der Allergene: Pollenwarnung, Pollen-Ampel und die beiden Pollen auf dem Hauptscreen berücksichtigen nur die gewählten |
-| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht**, Schalter für die **Nacht-Uhr**; auf dem ESP32-P4 Schalter für **animierte Wettersymbole** (Hauptsymbol und Nacht-Uhr, an) und für die vier Stundensymbole (aus); **Ruhezeit** ohne Warnungen auf dem Display (aus, feste Uhrzeiten oder wie der Nachtmodus) |
+| **Display** | Helligkeit 10–100 %, Dimm-Timeout, **Tag- und Nachtmodus**: aus, feste Uhrzeiten (Von/Bis) oder **nach Sonnenuntergang und Sonnenaufgang** (Beginn und Ende in Minuten verschiebbar), eigene Nacht-Helligkeit 0–50 %, getrennter Schalter für ein **dunkles Design in der Nacht**, Schalter für die **Nacht-Uhr**; **Kacheln pro Seite** der Sensor-Seite (8 oder 12); auf dem ESP32-P4 Schalter für **animierte Wettersymbole** (Hauptsymbol und Nacht-Uhr, an) und für die vier Stundensymbole (aus); **Ruhezeit** ohne Warnungen auf dem Display (aus, feste Uhrzeiten oder wie der Nachtmodus) |
 | **Biowetter** | DWD-Zone (A–K), Wetterfühligkeit: 4 wählbare Kategorien für die Biowetter-Kurzübersicht auf dem Hauptscreen |
 | **Ampel-Konfiguration** | Modus der WetterAmpel (Temperatur / Pollen (meine Allergene) / Luftqualität) und Temperaturschwellen für Grün/Gelb/Rot, mit Live-Anzeige, was die Ampel gerade zeigt |
 | **Benachrichtigung aufs Handy (ntfy)** | ein/aus, Server, Thema, optional Zugangstoken, welche Meldungen kommen (Sensor-Grenzwerte, Lüften-Warnung), Entwarnung, Testnachricht (siehe unten) |
@@ -70,6 +70,7 @@ Zusätzlich liefert `/log` (auch über den Knopf „Log ansehen“) das Diagnose
 | Hitze-Hinweis ab / Wetterumschwung / Gießen | 27 °C / an / aus |
 | Nacht-Uhr | aus |
 | Ruhezeit (keine Warnungen auf dem Display) | aus (bei „Feste Uhrzeiten“ 22:00 bis 07:00) |
+| Sensor-Seite: Kacheln pro Seite | 12 |
 | Allergene | alle acht gewählt |
 | Ampel | Modus Temperatur, Grün 15–19 °C, Gelb 20–24 °C, Rot 25–99 °C |
 | Biowetter-Zone | A |
@@ -145,6 +146,7 @@ In addition `/log` (also via the button "Log ansehen") provides the diagnostic l
 | Brightness | 80 % |
 | Dim timeout | 3 minutes |
 | Quiet hours (no warnings on the display) | off (with "fixed times" 22:00 to 07:00) |
+| Sensor page: tiles per page | 12 |
 | Home Assistant (MQTT) | off (topic prefix `wettercube-fusion`) |
 | Night mode | off (with "fixed times" 22:00 to 06:00, with "sun" 30 minutes after sunset until sunrise; night brightness 10 %, dark theme off) |
 | Pollen warning / DWD warnings | on |

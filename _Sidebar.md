@@ -8,6 +8,7 @@
 * [Screens und Funktionen](Screens-und-Funktionen)
 * [Sensoren](Sensoren)
 * [Home Assistant und Schalter](Home-Assistant)
+* [WetterCube Next (Zusatzdisplays)](WetterCube-Next)
 * [Lüften und Raumklima](Lueften)
 * [Speicherkarte](Speicherkarte)
 * [Wiederherstellung](Wiederherstellung)

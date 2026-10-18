@@ -23,6 +23,7 @@ WetterCube Fusion ist die nächste Stufe der WetterCube-Familie: ein großes **7
 | [Screens und Funktionen](Screens-und-Funktionen) | alle Bildschirme (inkl. Allergene), Hinweis-Kachel, Datenquellen |
 | [Sensoren](Sensoren) | interner Umweltsensor, ESPHome/MQTT, Korrektur |
 | [Home Assistant und Schalter](Home-Assistant) | Werte in Home Assistant, Schalter-Kacheln, `/api/status` |
+| [WetterCube Next](WetterCube-Next) | kleine Zusatzdisplays (CYD), Schnittstelle `/api/next` |
 | [Lüften und Raumklima](Lueften) | Lüften-Ampel, Taupunkt, Warnung bei zu feuchten Räumen |
 | [Speicherkarte](Speicherkarte) | Verlauf der Sensoren und Dauer-Log auf microSD |
 | [Wiederherstellung](Wiederherstellung) | Notfall-App: Firmware erneuern, Werksreset, Rollback nach fehlgeschlagenem Update |
