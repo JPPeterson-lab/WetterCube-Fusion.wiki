@@ -23,7 +23,7 @@
 | `b` | Blöcke, durch Komma getrennt; leer = alle |
 | `e` | Prüfsumme (`etag`) der letzten Antwort; unverändert → `304 Not Modified` |
 
-Blöcke: `wetter` (Temperatur, gefühlt, Feuchte, Druck, Wind, WMO-Code und Text, Min/Max, UV, Sonne, Mond), `vorhersage` (4 Zeitpunkte), `pollen` (8 Allergene: jetzt/heute/morgen/übermorgen, Auswahl), `bio` (7 Kategorien × 5 Zeiträume), `luft`, `sensoren` (Raum, Name, Wert, Einheit), `lueften`. Der Kopf enthält `v` (Formatversion), `t` (Zeit), `tz`, `version` und `etag`.
+Der Block `sensoren` liefert je Sensor `id`, `raum`, `name`, `wert`, `einheit`, `ok`; der Block `bio` enthält zusätzlich `sel` (die vier Kategorien der Kurzübersicht aus den Einstellungen der Fusion). Blöcke: `wetter` (Temperatur, gefühlt, Feuchte, Druck, Wind, WMO-Code und Text, Min/Max, UV, Sonne, Mond), `vorhersage` (4 Zeitpunkte), `pollen` (8 Allergene: jetzt/heute/morgen/übermorgen, Auswahl), `bio` (7 Kategorien × 5 Zeiträume), `luft`, `sensoren` (Raum, Name, Wert, Einheit), `lueften`. Der Kopf enthält `v` (Formatversion), `t` (Zeit), `tz`, `version` und `etag`.
 
 ### Einrichtung des Next
 
@@ -39,4 +39,4 @@ Beim ersten Start spannt es das WLAN **WetterCube-Next-Setup** auf (Adresse `192
 - Next finds the Fusion by itself (or you enter its address) and asks every 30 seconds. If nothing changed, the Fusion answers `304`.
 - **No MQTT broker** is needed.
 - `GET /api/next?b=<blocks>&e=<etag>`; blocks: `wetter`, `vorhersage`, `pollen`, `bio`, `luft`, `sensoren`, `lueften`.
-- First start opens the Wi-Fi **WetterCube-Next-Setup** (`192.168.4.1`); settings in the web UI (`http://wettercube-next.local`). Tapping the display turns the page.
+- First start opens the Wi-Fi **WetterCube-Next-Setup** (`192.168.4.1`); settings in the web UI (`http://wettercube-next.local`). Tapping the display turns the page. The `sensoren` block carries a sensor `id` (the Next lets you pick which values show up in the tile "Räume"); the `bio` block carries `sel`, the four categories of the Fusion's short overview, which the Next shows as well.
