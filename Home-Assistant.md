@@ -67,6 +67,12 @@ Ohne Zustand-Thema merkt sich der WetterCube nur, was er zuletzt gesendet hat. I
 | Shelly (MQTT) | `shellies/<id>/relay/0/command` | `shellies/<id>/relay/0` | `on` / `off` |
 | ESPHome-Schalter | `<name>/switch/<schalter>/command` | `<name>/switch/<schalter>/state` | `ON` / `OFF` |
 
+**Lampe mit WLED:** Home Assistant bindet WLED normalerweise über die eigene **WLED-Integration** (HTTP) ein, nicht über MQTT. Solche Geräte tauchen auf der Seite **Schalter** deshalb **nicht** von selbst auf: Der WetterCube spricht nur mit dem MQTT-Broker. So klappt es trotzdem:
+
+1. In WLED unter **Config → Sync Interfaces → MQTT** die Verbindung zum selben Broker einschalten (Adresse, Port, Benutzer und Passwort wie auf der Seite Sensoren, Schritt 1) und das **Gerätethema** merken (Standard `wled/` plus sechs Zeichen, zum Beispiel `wled/ab12cd`).
+2. Mit dem Standardthema meldet sich die Lampe auf der Seite **Schalter** von selbst als „WLED …“ in Schritt 1; Haken setzen und hinzufügen. Sonst unter „Meine Lampe taucht hier nicht auf“ Namen und Gerätethema eintragen und **WLED hinzufügen**.
+3. Dahinter steckt: Befehl `ON` oder `OFF` an das Gerätethema, Zustand aus `<Thema>/g` (Helligkeit, „größer als 0“ heißt an). Farbe und Effekte bleiben in WLED und Home Assistant; die Kachel schaltet nur ein und aus.
+
 Die Schalter stehen in der Einstellungssicherung (Befehle und Themen, kein Passwort).
 
 ---
@@ -133,5 +139,11 @@ Without a state topic the WetterCube only remembers what it sent last. If the br
 | Tasmota | `cmnd/<name>/POWER` | `stat/<name>/POWER` | `ON` / `OFF` |
 | Shelly (MQTT) | `shellies/<id>/relay/0/command` | `shellies/<id>/relay/0` | `on` / `off` |
 | ESPHome switch | `<name>/switch/<switch>/command` | `<name>/switch/<switch>/state` | `ON` / `OFF` |
+
+**Lamp with WLED:** Home Assistant normally connects WLED through its own **WLED integration** (HTTP), not over MQTT. Such devices therefore do **not** show up on the page **Schalter** by themselves: the WetterCube only talks to the MQTT broker. Here is how it works anyway:
+
+1. In WLED under **Config → Sync Interfaces → MQTT** switch on the connection to the same broker (address, port, user and password as on the Sensoren page, step 1) and note the **device topic** (default `wled/` plus six characters, for example `wled/ab12cd`).
+2. With the default topic the lamp appears on the page **Schalter** by itself as "WLED …" in step 1; tick it and add it. Otherwise enter name and device topic under "Meine Lampe taucht hier nicht auf" and press **WLED hinzufügen**.
+3. Behind it: the command `ON` or `OFF` goes to the device topic, the state comes from `<topic>/g` (brightness, "greater than 0" means on). Color and effects stay in WLED and Home Assistant; the tile only switches on and off.
 
 The switches are part of the settings backup (commands and topics, no password).
