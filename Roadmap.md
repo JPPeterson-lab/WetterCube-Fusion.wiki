@@ -2,7 +2,7 @@
 
 **[Deutsch](#deutsch) · [English](#english)**
 
-<p align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCube-Fusion/main/assets/roadmap.svg" alt="Roadmap 2026–2027: Die WetterCube-Familie" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/JPPeterson-lab/WetterCube-Fusion/main/assets/roadmap.png" alt="Roadmap 2026–2027: Die WetterCube-Familie" width="100%"></p>
 
 ---
 
@@ -14,7 +14,7 @@
 | Q3 2026 | **WetterCubePlus** | veröffentlicht | DWD-Warnwetter, Pollen, Regenradar, WebUI und Themes (ESP32-S3, 3,5") |
 | Q3 2026 | **WetterCubePlus XL** (Fork) | veröffentlicht | Die große Variante auf Basis der WetterCubePlus (ESP32-S3, 7") |
 | Q1 2027 | **WetterCube Fusion** | in Entwicklung (v0.9.9-alpha6) | 7-Zoll-Touch, Umweltsensoren, Lüften, Handy-Nachrichten, MQTT, Home Assistant, Schalter-Kacheln (ESP32-P4, ESP-IDF) |
-| Q1 2027 | **WetterCube Next** | in Entwicklung (Teil des Fusion-Projekts) | Kleine Zusatzdisplays (ESP32 CYD, 2,8") zeigen Daten der Fusion, ohne MQTT-Broker |
+| Q1 2027 | **WetterCube Next** | **Modul zum Fusion**, in Entwicklung | Zusätzliches Modul zum Fusion, parallel zu ihm entwickelt: kleine Zusatzdisplays (ESP32 CYD, 2,8") zeigen Daten der Fusion, ohne MQTT-Broker |
 | Q3 2027 | **WetterCube Apex** | geplant | Die nächste Stufe der Familie, Details folgen |
 
 **Fusion im Detail** (laut Teaser: größer, besser, interne Umweltsensoren, MQTT ready, inklusive aller WetterCubePlus-Funktionen):
@@ -33,7 +33,7 @@
 | Q3 2026 | **WetterCubePlus** | released | DWD severe weather, pollen, rain radar, web UI and themes (ESP32-S3, 3.5") |
 | Q3 2026 | **WetterCubePlus XL** (fork) | released | The large variant based on the WetterCubePlus (ESP32-S3, 7") |
 | Q1 2027 | **WetterCube Fusion** | in development (v0.9.9-alpha6) | 7-inch touch, environment sensors, airing, phone messages, MQTT, Home Assistant, switch tiles (ESP32-P4, ESP-IDF) |
-| Q1 2027 | **WetterCube Next** | in development (part of the Fusion project) | Small satellite displays (ESP32 CYD, 2.8") show Fusion data, without an MQTT broker |
+| Q1 2027 | **WetterCube Next** | **module for the Fusion**, in development | Additional module for the Fusion, developed in parallel: small satellite displays (ESP32 CYD, 2.8") show Fusion data, without an MQTT broker |
 | Q3 2027 | **WetterCube Apex** | planned | The next step of the family, details to follow |
 
 **Fusion in detail:** (1) done: the XL state taken over into a pure ESP-IDF project with the new UI and an allergen screen (Arduino-ESP32 removed since v0.6.0); (2) done (v0.7 to v0.9.9-alpha6): environment sensors (internal and via MQTT), limits with alarm, airing traffic light with humidity warning, phone messages (ntfy), night mode by the sun with night clock, quiet hours, memory card, rollback and recovery app, 32 weather icons, moon phase and UV index, **Home Assistant** (MQTT discovery, `/api/status`) and **switch tiles**; (3) prepared: the ESP32-P4 board becomes the main board (board layer, build, recovery app, animated weather icons), bring-up in a few days when it arrives, the S3 state stays as a backup; (4) then: continue on the P4, 7-day forecast, further ideas, the way through beta to release candidates.
