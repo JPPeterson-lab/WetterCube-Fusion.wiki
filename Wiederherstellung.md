@@ -34,6 +34,32 @@ Oben steht, **warum** die Wiederherstellung geöffnet wurde, unten der Zustand (
 - **Von der Speicherkarte:** die Datei `notfall/firmware.bin`. Sie wird vor jeder Nutzung geprüft (Firmware-Abbild, richtiger Chip, richtiges Projekt, Länge, SHA-256-Summe). Zeigt die Taste „nicht nutzbar“, steht der Grund darunter.
 - **Aus dem Gerät (Platz A/B):** Nach einem Update liegt die vorherige Version noch im anderen Speicherplatz. Sie lässt sich ohne Karte wieder starten.
 
+### So sieht die Notfall-App aus
+
+Die Aufnahmen stammen von der Notfall-App auf dem Gerät (halbe Auflösung); die Angaben zu Versionen und Sicherungen sind Beispieldaten.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_pruefung.png?raw=true" width="400"><br><sub>Start: prüft Speicherkarte und Firmware</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_start.png?raw=true" width="400"><br><sub>Hauptmenü der Notfall-App</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_quelle_firmware.png?raw=true" width="400"><br><sub>Firmware wählen (Speicherkarte oder Gerät)</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_quelle_komplett.png?raw=true" width="400"><br><sub>Quelle für „Komplett zurücksetzen“</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_bestaetigen_firmware.png?raw=true" width="400"><br><sub>Rückfrage: Firmware wiederherstellen</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_bestaetigen_zuruecksetzen.png?raw=true" width="400"><br><sub>Rückfrage: alles zurücksetzen</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_fortschritt.png?raw=true" width="400"><br><sub>Installation läuft</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_fertig.png?raw=true" width="400"><br><sub>Fertig</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_fehler.png?raw=true" width="400"><br><sub>Fehler (hier: beschädigte Datei)</sub></td>
+  </tr>
+</table>
+
 ### Die Speicherkarte macht es einfach
 
 Mit einer microSD-Karte im Gerät passiert die Vorsorge **von selbst** (siehe [Speicherkarte](Speicherkarte)):
@@ -82,6 +108,32 @@ At the top it says **why** the recovery was opened, at the bottom the state (mem
 **Sources for the firmware:**
 - **From the memory card:** the file `notfall/firmware.bin`. It is checked before every use (firmware image, correct chip, correct project, length, SHA-256 sum). If a button says "nicht nutzbar" (not usable), the reason is written below it.
 - **From the device (slot A/B):** after an update the previous version is still in the other slot. It can be started again without a card.
+
+### What the recovery app looks like
+
+The pictures come from the recovery app on the device (half resolution); version and backup details are sample data.
+
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_pruefung.png?raw=true" width="400"><br><sub>Start: checks memory card and firmware</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_start.png?raw=true" width="400"><br><sub>Main menu of the recovery app</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_quelle_firmware.png?raw=true" width="400"><br><sub>Choose firmware (memory card or device)</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_quelle_komplett.png?raw=true" width="400"><br><sub>Source for “Komplett zurücksetzen” (full reset)</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_bestaetigen_firmware.png?raw=true" width="400"><br><sub>Confirmation: restore firmware</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_bestaetigen_zuruecksetzen.png?raw=true" width="400"><br><sub>Confirmation: reset everything</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_fortschritt.png?raw=true" width="400"><br><sub>Installation in progress</sub></td>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_fertig.png?raw=true" width="400"><br><sub>Done</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/notfall_fehler.png?raw=true" width="400"><br><sub>Error (here: damaged file)</sub></td>
+  </tr>
+</table>
 
 ### The memory card makes it easy
 

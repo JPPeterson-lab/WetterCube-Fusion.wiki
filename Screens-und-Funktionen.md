@@ -8,7 +8,7 @@
 
 ### Bilder
 
-Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mit `/screenshot.bmp`, die farbigen Werte sind Beispieldaten (`/demo`).
+Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder sind pixelgenaue Aufnahmen vom Gerät (1024×600, Firmware 0.9.9-alpha7), entstanden mit `/screenshot.bmp`; die farbigen Werte sind Beispieldaten (`/demo`).
 
 ![light](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/uebersicht_hell.png?raw=true)
 
@@ -27,6 +27,10 @@ Helles und dunkles Design (umschaltbar im Menü-Screen). Die Bilder entstehen mi
 | Hauptscreen mit Regenhinweis und Update-Symbol<br>![Hauptscreen mit Regenhinweis und Update-Symbol](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_hell.png?raw=true) | ![Hauptscreen mit Regenhinweis und Update-Symbol dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_dunkel.png?raw=true) |
 | Hauptscreen mit Frost- und UV-Hinweis<br>![Hauptscreen mit Frost- und UV-Hinweis](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_hell.png?raw=true) | ![Hauptscreen mit Frost- und UV-Hinweis dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_dunkel.png?raw=true) |
 | Warnliste<br>![Warnliste](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_hell.png?raw=true) | ![Warnliste dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_dunkel.png?raw=true) |
+| Menü und System<br>![Menü und System](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/menu_hell.png?raw=true) | ![Menü und System dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/menu_dunkel.png?raw=true) |
+| Nachtuhr<br>![Nachtuhr](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/nachtuhr_hell.png?raw=true) | ![Nachtuhr dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/nachtuhr_dunkel.png?raw=true) |
+| Lüften-Warnung<br>![Lüften-Warnung](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/lueftenwarnung_hell.png?raw=true) | ![Lüften-Warnung dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/lueftenwarnung_dunkel.png?raw=true) |
+| Startbild<br>![Startbild](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/boot_hell.png?raw=true) | ![Startbild dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/boot_dunkel.png?raw=true) |
 
 ### Bildschirme
 
@@ -140,6 +144,10 @@ Light and dark design (switch in the menu screen). The pictures are taken with `
 | Main screen with rain hint and update icon<br>![Main screen with rain hint and update icon](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_hell.png?raw=true) | ![Main screen with rain hint and update icon dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_regen_dunkel.png?raw=true) |
 | Main screen with frost and UV hint<br>![Main screen with frost and UV hint](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_hell.png?raw=true) | ![Main screen with frost and UV hint dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/main_frost_dunkel.png?raw=true) |
 | Warning list<br>![Warning list](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_hell.png?raw=true) | ![Warning list dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/warnliste_dunkel.png?raw=true) |
+| Menu and system<br>![Menu and system](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/menu_hell.png?raw=true) | ![Menu and system dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/menu_dunkel.png?raw=true) |
+| Night clock<br>![Night clock](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/nachtuhr_hell.png?raw=true) | ![Night clock dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/nachtuhr_dunkel.png?raw=true) |
+| Airing warning<br>![Airing warning](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/lueftenwarnung_hell.png?raw=true) | ![Airing warning dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/lueftenwarnung_dunkel.png?raw=true) |
+| Start screen<br>![Start screen](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/boot_hell.png?raw=true) | ![Start screen dunkel](https://github.com/JPPeterson-lab/WetterCube-Fusion/blob/main/assets/screens/boot_dunkel.png?raw=true) |
 
 ### Screens
 
