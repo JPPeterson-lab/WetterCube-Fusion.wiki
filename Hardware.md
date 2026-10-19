@@ -33,11 +33,11 @@ Stand: Das Board ist das **Hauptboard** und kommt in einigen Tagen. Der Code ist
 
 ### Stromversorgung
 
-Per **USB-C**. Wegen Display, Backlight und den Stromspitzen beim WLAN-Senden empfiehlt sich ein **Netzteil mit mindestens 5 V / 2 A** und ein **kurzes, dickes Kabel**. Ein schwaches Netzteil oder Kabel kann zu WLAN-Fehlern oder einem Brownout-Reset führen (siehe [Diagnose](Diagnose-und-Fehlersuche)).
+Per **USB-C** am Anschluss mit der Beschriftung **UART** („USB TO UART“). Wegen Display, Backlight und den Stromspitzen beim WLAN-Senden empfiehlt sich ein **Netzteil mit mindestens 5 V / 2 A** und ein **kurzes, dickes Kabel**. Ein schwaches Netzteil oder Kabel kann zu WLAN-Fehlern oder einem Brownout-Reset führen (siehe [Diagnose](Diagnose-und-Fehlersuche)).
 
 ### Hinweise
 
-- Die Ausgabe im Seriellen Monitor (115200 Baud) kommt über den USB-Anschluss des Boards (`/dev/cu.usbmodem…`); dort wird auch geflasht.
+- **Flashen und Log:** Beide Boards haben mehrere USB-Anschlüsse. Zum Flashen (Web-Installer, `build.sh flash`) und für die Ausgabe im Seriellen Monitor (115200 Baud, am Mac meist `/dev/cu.usbmodem…`) wird der Anschluss mit der Beschriftung **UART** („USB TO UART“) benutzt. Wird das Board nicht erkannt, die BOOT-Taste gedrückt halten, während du das Kabel ansteckst oder RESET drückst, dann loslassen (Download-Modus).
 - Wegen der Speicherbandbreite wird auf dem S3 im Teilrendering gezeichnet (siehe [Entwicklung](Entwicklung)); auf dem P4 mit DSI-Framebuffer und 32 MB PSRAM voraussichtlich nicht mehr nötig.
 
 ---
@@ -71,9 +71,9 @@ Status: this is the **main board** and arrives in a few days. The code is prepar
 
 ### Power supply
 
-Via **USB-C**. Because of the display, the backlight and the current peaks when transmitting over Wi-Fi, a **power supply of at least 5 V / 2 A** and a **short, thick cable** are recommended. A weak supply or cable can cause Wi-Fi failures or a brownout reset (see [Diagnostics](Diagnose-und-Fehlersuche)).
+Via **USB-C** at the port labelled **UART** ("USB TO UART"). Because of the display, the backlight and the current peaks when transmitting over Wi-Fi, a **power supply of at least 5 V / 2 A** and a **short, thick cable** are recommended. A weak supply or cable can cause Wi-Fi failures or a brownout reset (see [Diagnostics](Diagnose-und-Fehlersuche)).
 
 ### Notes
 
-- Serial monitor output (115200 baud) comes through the board's USB port (`/dev/cu.usbmodem…`); that is also where it is flashed.
+- **Flashing and log:** Both boards have several USB ports. For flashing (web installer, `build.sh flash`) and for the serial monitor output (115200 baud, usually `/dev/cu.usbmodem…` on a Mac) use the port labelled **UART** ("USB TO UART"). If the board is not detected, hold the BOOT button while you plug in the cable or press RESET, then release it (download mode).
 - Because of memory bandwidth the S3 draws with partial rendering (see [Development](Entwicklung)); on the P4 with a DSI framebuffer and 32 MB PSRAM this is expected to be unnecessary.

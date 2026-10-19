@@ -11,7 +11,7 @@
 **Variante A: Web-Installer (empfohlen, keine Entwicklungsumgebung nötig)**
 
 1. [Web-Installer öffnen](https://jppeterson-lab.github.io/WetterCube-Fusion/) (nur **Google Chrome** oder **Microsoft Edge**, wegen WebSerial).
-2. Board per **USB-C** verbinden, „Installieren“ wählen und den Anweisungen folgen.
+2. Board per **USB-C-Datenkabel** am Anschluss mit der Beschriftung **UART** („USB TO UART“) verbinden (beim P4- wie beim S3-Board), „Installieren“ wählen und den Anweisungen folgen. Wird das Board nicht erkannt: BOOT-Taste gedrückt halten, während du das Kabel ansteckst oder RESET drückst, dann loslassen.
 3. **Achtung:** Die Installation löscht den Flash und damit auch **Einstellungen und WLAN-Passwort**. Wer sie behalten will, sichert vorher in der Web-Oberfläche die Einstellungen (siehe [Einstellungen](Einstellungen)).
 
 **Variante B: selbst bauen (ESP-IDF)** – siehe [Entwicklung](Entwicklung). Danach läuft alles Weitere per Update über WLAN (kein USB mehr nötig).
@@ -40,7 +40,7 @@ Das Gerät versucht es beim Start **zweimal**. Klappt es nicht, zeigt es den Ein
 **Option A: Web installer (recommended, no development environment needed)**
 
 1. [Open the web installer](https://jppeterson-lab.github.io/WetterCube-Fusion/) (**Google Chrome** or **Microsoft Edge** only, because of WebSerial).
-2. Connect the board via **USB-C**, choose "Install" and follow the instructions.
+2. Connect the board with a **USB-C data cable** at the port labelled **UART** ("USB TO UART", on the P4 board as on the S3 board), choose "Install" and follow the instructions. If the board is not detected: hold the BOOT button while you plug in the cable or press RESET, then release it.
 3. **Careful:** the installation erases the flash, including **settings and the Wi-Fi password**. If you want to keep them, back up your settings in the web interface first (see [Settings](Einstellungen)).
 
 **Option B: build it yourself (ESP-IDF)** – see [Development](Entwicklung). After that, everything else works through updates over Wi-Fi (no more USB needed).
