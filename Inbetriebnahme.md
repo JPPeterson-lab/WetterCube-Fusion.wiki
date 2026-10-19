@@ -6,8 +6,6 @@
 
 ## Deutsch
 
-> **Solange das Repository privat ist**, steht der Web-Installer nicht zur Verfügung: Die Firmware wird dann selbst gebaut und geflasht (siehe [Entwicklung](Entwicklung)). Die Schritte unten gelten, sobald der Web-Installer öffentlich ist.
-
 ### 1. Firmware aufspielen
 
 **Variante A: Web-Installer (empfohlen, keine Entwicklungsumgebung nötig)**
@@ -36,8 +34,6 @@ Das Gerät versucht es beim Start **zweimal**. Klappt es nicht, zeigt es den Ein
 ---
 
 ## English
-
-> **While the repository is private** the web installer is not available: build and flash the firmware yourself (see [Development](Entwicklung)). The steps below apply once the web installer is public.
 
 ### 1. Install the firmware
 

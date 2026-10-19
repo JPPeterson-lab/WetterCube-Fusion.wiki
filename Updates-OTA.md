@@ -26,7 +26,7 @@ Einstellungen und WLAN-Daten bleiben bei einem Update erhalten.
 
 ### Firmware aus einer Datei und Rollback
 
-- In der Web-Oberfläche (Reiter *System*) lässt sich eine **`firmware.bin` hochladen**, zum Beispiel solange das Repository privat ist und die Update-Prüfung nichts findet. Die Datei wird vor dem Schreiben geprüft.
+- In der Web-Oberfläche (Reiter *System*) lässt sich eine **`firmware.bin` hochladen**, zum Beispiel für eine Testversion oder wenn die Update-Prüfung nichts findet. Die Datei wird vor dem Schreiben geprüft.
 - Jede neue Firmware läuft zuerst **auf Probe**: Erst nach 60 Sekunden gesundem Betrieb gilt sie als gültig. Startet sie nicht oder wird der Strom gezogen, läuft nach dem nächsten Neustart **automatisch die vorherige Version** („Update zurückgenommen“). Mehr in [Wiederherstellung](Wiederherstellung).
 
 ### Hinweise
@@ -62,7 +62,7 @@ Settings and Wi-Fi data are kept across an update.
 
 ### Firmware from a file and rollback
 
-- In the web interface (tab *System*) a **`firmware.bin` can be uploaded**, for example while the repository is private and the update check finds nothing. The file is checked before writing.
+- In the web interface (tab *System*) a **`firmware.bin` can be uploaded**, for example for a test version or when the update check finds nothing. The file is checked before writing.
 - Every new firmware first runs **on probation**: only after 60 seconds of healthy operation it counts as valid. If it does not start or the power is pulled, the **previous version runs automatically** after the next restart ("Update zurückgenommen"). More in [Recovery](Wiederherstellung).
 
 ### Notes
