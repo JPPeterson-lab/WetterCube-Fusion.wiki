@@ -8,7 +8,7 @@
 
 **Hinweis:** WetterCube ist ein Softwareprojekt. Das Board kaufst du selbst, ein Gehäuse gestaltest oder druckst du nach deinem Geschmack; ich versuche, passende Gehäuse anzubieten.
 
-**Nur auf Waveshare-Boards:** Die Software läuft gesichert nur auf genau diesen Boards (siehe unten). Kombi-Boards mit Display unterscheiden sich von Anbieter zu Anbieter oft in Display, Touch oder Anschlüssen; andere Boards werden nicht unterstützt und können Probleme machen.
+**Nur auf Waveshare-Boards:** Die Software läuft gesichert nur auf genau diesen Boards (siehe unten). Kombi-Boards mit Display unterscheiden sich von Anbieter zu Anbieter oft in Display, Touch oder Anschlüssen; andere Boards werden nicht unterstützt und können Probleme machen. Sobald weitere Boards zur Verfügung stehen, sollen langfristig auch boardspezifische Versionen angeboten werden; einen festen Termin gibt es noch nicht.
 
 Fusion braucht **keine Verkabelung**: Display, Touch und Backlight-Steuerung sitzen fest auf dem Board. Das ist Absicht: Komplette Boards mit integriertem Display machen den Bau auch für Leute einfach, die sich mit dem Bauen und Verkabeln von ESP32 und Co. nicht auskennen. Wer nicht crimpen und löten möchte, ist mit dem Fusion richtig; WetterCube und WetterCubePlus verlangen dagegen Crimpen und Löten.
 
@@ -48,7 +48,7 @@ Per **USB-C** am Anschluss mit der Beschriftung **UART** („USB TO UART“). We
 
 **Note:** WetterCube is a software project. You buy the board yourself and design or print a case to your own taste; I try to offer matching cases.
 
-**Waveshare boards only:** The software is only reliably supported on exactly these boards (see below). Combined boards with a display often differ from vendor to vendor in display, touch or connectors; other boards are not supported and can cause problems.
+**Waveshare boards only:** The software is only reliably supported on exactly these boards (see below). Combined boards with a display often differ from vendor to vendor in display, touch or connectors; other boards are not supported and can cause problems. As soon as more boards are available, board-specific versions are to be offered in the long term; there is no fixed date yet.
 
 Fusion needs **no wiring**: display, touch and backlight control are built onto the board. This is deliberate: complete boards with an integrated display make building easy even for people who know nothing about building and wiring up an ESP32 and the like. If you do not want to crimp and solder, the Fusion is the right choice; WetterCube and WetterCubePlus, by contrast, require crimping and soldering.
 
