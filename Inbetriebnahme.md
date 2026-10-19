@@ -8,6 +8,8 @@
 
 ### 1. Firmware aufspielen
 
+> **Nur Waveshare-Boards:** Der Web-Installer und die Firmware sind für das Waveshare ESP32-P4-WIFI6-Touch-LCD-7B und das Waveshare ESP32-S3-Touch-LCD-7B gedacht. Andere Boards werden nicht unterstützt und können Probleme machen.
+
 **Variante A: Web-Installer (empfohlen, keine Entwicklungsumgebung nötig)**
 
 1. [Web-Installer öffnen](https://jppeterson-lab.github.io/WetterCube-Fusion/) (nur **Google Chrome** oder **Microsoft Edge**, wegen WebSerial).
@@ -36,6 +38,8 @@ Das Gerät versucht es beim Start **zweimal**. Klappt es nicht, zeigt es den Ein
 ## English
 
 ### 1. Install the firmware
+
+> **Waveshare boards only:** The web installer and the firmware are meant for the Waveshare ESP32-P4-WIFI6-Touch-LCD-7B and the Waveshare ESP32-S3-Touch-LCD-7B. Other boards are not supported and can cause problems.
 
 **Option A: Web installer (recommended, no development environment needed)**
 
