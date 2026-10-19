@@ -39,7 +39,7 @@ Per **USB-C** am Anschluss mit der Beschriftung **UART** („USB TO UART“). We
 
 ### Hinweise
 
-- **Flashen und Log:** Beide Boards haben mehrere USB-Anschlüsse. Zum Flashen (Web-Installer, `build.sh flash`) und für die Ausgabe im Seriellen Monitor (115200 Baud, am Mac meist `/dev/cu.usbmodem…`) wird der Anschluss mit der Beschriftung **UART** („USB TO UART“) benutzt. Wird das Board nicht erkannt, die BOOT-Taste gedrückt halten, während du das Kabel ansteckst oder RESET drückst, dann loslassen (Download-Modus).
+- **Flashen und Log:** Beide Boards haben mehrere USB-Anschlüsse. Zum Flashen (Web-Installer) und für die Ausgabe im Seriellen Monitor (115200 Baud, am Mac meist `/dev/cu.usbmodem…`) wird der Anschluss mit der Beschriftung **UART** („USB TO UART“) benutzt. Wird das Board nicht erkannt, die BOOT-Taste gedrückt halten, während du das Kabel ansteckst oder RESET drückst, dann loslassen (Download-Modus).
 - Wegen der Speicherbandbreite wird auf dem S3 im Teilrendering gezeichnet (siehe [Entwicklung](Entwicklung)); auf dem P4 mit DSI-Framebuffer und 32 MB PSRAM voraussichtlich nicht mehr nötig.
 
 ---
@@ -79,5 +79,5 @@ Via **USB-C** at the port labelled **UART** ("USB TO UART"). Because of the disp
 
 ### Notes
 
-- **Flashing and log:** Both boards have several USB ports. For flashing (web installer, `build.sh flash`) and for the serial monitor output (115200 baud, usually `/dev/cu.usbmodem…` on a Mac) use the port labelled **UART** ("USB TO UART"). If the board is not detected, hold the BOOT button while you plug in the cable or press RESET, then release it (download mode).
+- **Flashing and log:** Both boards have several USB ports. For flashing (web installer) and for the serial monitor output (115200 baud, usually `/dev/cu.usbmodem…` on a Mac) use the port labelled **UART** ("USB TO UART"). If the board is not detected, hold the BOOT button while you plug in the cable or press RESET, then release it (download mode).
 - Because of memory bandwidth the S3 draws with partial rendering (see [Development](Entwicklung)); on the P4 with a DSI framebuffer and 32 MB PSRAM this is expected to be unnecessary.

@@ -36,7 +36,7 @@ Einstellungen und WLAN-Daten bleiben bei einem Update erhalten.
 
 ### Notfall: Firmware per USB neu aufspielen
 
-Startet das Gerät gar nicht mehr (z. B. weil es während eines Updates vom Strom getrennt wurde), kann die Firmware mit dem [Web-Installer](https://jppeterson-lab.github.io/WetterCube-Fusion/) oder per USB (`bash build.sh flash PORT`) neu aufgespielt werden. Die Installation löscht dabei den Flash, also auch Einstellungen und WLAN-Daten.
+Startet das Gerät gar nicht mehr (z. B. weil es während eines Updates vom Strom getrennt wurde), kann die Firmware mit dem [Web-Installer](https://jppeterson-lab.github.io/WetterCube-Fusion/) neu aufgespielt werden. Die Installation löscht dabei den Flash, also auch Einstellungen und WLAN-Daten.
 
 ---
 
@@ -72,4 +72,4 @@ Settings and Wi-Fi data are kept across an update.
 
 ### Emergency: reinstall the firmware via USB
 
-If the device no longer starts at all (e.g. because it was disconnected from power during an update), the firmware can be reinstalled via USB with the [web installer](https://jppeterson-lab.github.io/WetterCube-Fusion/) or with `bash build.sh flash PORT`. The installation erases the flash, including settings and Wi-Fi data.
+If the device no longer starts at all (e.g. because it was disconnected from power during an update), the firmware can be reinstalled via USB with the [web installer](https://jppeterson-lab.github.io/WetterCube-Fusion/) again. The installation erases the flash, including settings and Wi-Fi data.

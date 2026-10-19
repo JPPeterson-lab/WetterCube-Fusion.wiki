@@ -74,7 +74,7 @@ Reiter *System*, Karte *Firmware-Update*: eine `firmware.bin` hochladen. Die Dat
 
 ### Grenzen
 
-- Ist der **Bootloader** oder die **Partitionstabelle** zerstört (praktisch nur nach einem abgebrochenen USB-Flash), hilft nur der Rechner: [Web-Installer oder `bash build.sh flash`](Updates-OTA).
+- Ist der **Bootloader** oder die **Partitionstabelle** zerstört (praktisch nur nach einem abgebrochenen USB-Flash), hilft nur der Rechner: [Web-Installer](Updates-OTA).
 - Die Notfall-App wird **nur per USB** installiert (Teil des vollständigen Flashens). Geräte mit älterer Partitionierung brauchen einmal ein vollständiges USB-Flashen, die Einstellungen bleiben dabei erhalten.
 
 ---
@@ -149,5 +149,5 @@ Tab *System*, card *Firmware-Update*: upload a `firmware.bin`. The file is check
 
 ### Limits
 
-- If the **bootloader** or the **partition table** is destroyed (practically only after an aborted USB flash), only a computer helps: [web installer or `bash build.sh flash`](Updates-OTA).
+- If the **bootloader** or the **partition table** is destroyed (practically only after an aborted USB flash), only a computer helps: [web installer](Updates-OTA).
 - The recovery app is installed **via USB only** (part of the full flash). Devices with the older partitioning need one full USB flash, the settings are kept.
