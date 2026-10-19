@@ -8,7 +8,7 @@
 
 **Hinweis:** WetterCube ist ein Softwareprojekt. Das Board kaufst du selbst, ein Gehäuse gestaltest oder druckst du nach deinem Geschmack; ich versuche, passende Gehäuse anzubieten.
 
-Fusion braucht **keine Verkabelung**: Display, Touch und Backlight-Steuerung sitzen fest auf dem Board.
+Fusion braucht **keine Verkabelung**: Display, Touch und Backlight-Steuerung sitzen fest auf dem Board. Das ist Absicht: Komplette Boards mit integriertem Display machen den Bau auch für Leute einfach, die sich mit dem Bauen und Verkabeln von ESP32 und Co. nicht auskennen. Wer nicht crimpen und löten möchte, ist mit dem Fusion richtig; WetterCube und WetterCubePlus verlangen dagegen Crimpen und Löten.
 
 ### Zielboard: Waveshare ESP32-P4-WIFI6-Touch-LCD-7B
 
@@ -46,7 +46,7 @@ Per **USB-C**. Wegen Display, Backlight und den Stromspitzen beim WLAN-Senden em
 
 **Note:** WetterCube is a software project. You buy the board yourself and design or print a case to your own taste; I try to offer matching cases.
 
-Fusion needs **no wiring**: display, touch and backlight control are built onto the board.
+Fusion needs **no wiring**: display, touch and backlight control are built onto the board. This is deliberate: complete boards with an integrated display make building easy even for people who know nothing about building and wiring up an ESP32 and the like. If you do not want to crimp and solder, the Fusion is the right choice; WetterCube and WetterCubePlus, by contrast, require crimping and soldering.
 
 ### Target board: Waveshare ESP32-P4-WIFI6-Touch-LCD-7B
 
